@@ -6,7 +6,10 @@ spec = {
   "cover": {"kicker": "...", "title": "... <span class='acc'>...</span>", "sub": "..."},
   "items": [{"title": "...", "bad": "...", "good": "..."}, ...],     # 1 slide per item
   "close": {"title": "...", "sub": "..."},
-  "bad_label": "✕ Mitos", "good_label": "✓ Fakta"                    # opsional, default "Yang sering terjadi"/"Lakukan ini"
+  "bad_label": "✕ Mitos", "good_label": "✓ Fakta",                   # opsional, default "Yang sering terjadi"/"Lakukan ini"
+  "brand": "PEMDA NAIK KELAS", "brand_mark": "P", "handle": "@pemdanaikkelas",   # opsional, default brand Naik Kelas HQ
+  "swipe_label": "",                                                   # opsional (mis. "" untuk Reels), default "Geser →"
+  "theme": "navy-emas" atau {"--bg": "#...", ...}                     # opsional: nama preset di studio/tema_pemda.json atau dict CSS var
 }
 """
 import json, os, sys, asyncio
@@ -21,7 +24,7 @@ html, body { width:1080px; height:1350px; background:var(--bg); overflow:hidden;
 .s { position:relative; width:1080px; height:1350px; font-family:Inter, sans-serif; color:var(--ink); padding:110px 84px 120px; display:flex; flex-direction:column; }
 .dots { position:absolute; inset:0; background-image:radial-gradient(var(--line) 2px, transparent 2px); background-size:54px 54px; opacity:.55; }
 .glow { position:absolute; width:1100px; height:1100px; left:-300px; top:200px; border-radius:50%;
-        background:radial-gradient(circle, rgba(242,182,50,.16), transparent 62%); }
+        background:radial-gradient(circle, var(--glow, rgba(242,182,50,.16)), transparent 62%); }
 .top { position:relative; display:flex; justify-content:space-between; align-items:center; }
 .brand { display:flex; align-items:center; gap:14px; }
 .brand .sq { width:44px; height:44px; border-radius:11px; background:var(--acc); color:var(--bg); font:900 25px/44px Inter; text-align:center; }
@@ -51,15 +54,30 @@ html, body { width:1080px; height:1350px; background:var(--bg); overflow:hidden;
 """
 
 
+BRAND = {"name": "NAIK KELAS HQ", "mark": "N", "handle": "naikkelashq", "css": "", "swipe": "Geser →"}
+
+
+def set_brand(spec):
+    """Brand & tema opsional dari spec. Tanpa field ini output identik dengan versi lama."""
+    t = spec.get("theme")
+    if isinstance(t, str):
+        presets = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tema_pemda.json")))
+        t = presets[t]
+    css = (":root{" + "".join(f"{k}:{v};" for k, v in t.items()) + "}") if t else ""
+    BRAND.update(name=spec.get("brand", "NAIK KELAS HQ"), mark=spec.get("brand_mark", "N"),
+                 handle=spec.get("handle", "naikkelashq"), css=css, swipe=spec.get("swipe_label", "Geser →"))
+
+
 def frame(inner, i, n, swipe=True, cls=""):
-    foot = '<div class="foot">Geser →</div>' if swipe else '<div class="foot" style="color:var(--mute)">naikkelashq</div>'
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
+    foot = f'<div class="foot">{BRAND["swipe"]}</div>' if swipe else f'<div class="foot" style="color:var(--mute)">{BRAND["handle"]}</div>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}{BRAND["css"]}</style></head><body>'
             f'<div class="s"><div class="dots"></div><div class="glow"></div>'
-            f'<div class="top"><div class="brand"><div class="sq">N</div><span>NAIK KELAS HQ</span></div>'
+            f'<div class="top"><div class="brand"><div class="sq">{BRAND["mark"]}</div><span>{BRAND["name"]}</span></div>'
             f'<div class="pg">{i}/{n}</div></div><div class="body {cls}">{inner}</div>{foot}</div></body></html>')
 
 
 def slides(spec):
+    set_brand(spec)
     items = spec["items"]; n = len(items) + 2; out = []
     bl = spec.get("bad_label", "✕ Yang sering terjadi"); gl = spec.get("good_label", "✓ Lakukan ini")
     c = spec["cover"]

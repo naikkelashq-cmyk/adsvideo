@@ -1,0 +1,42 @@
+{
+ "slug": "4-mitos-pengadaan-langsung",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "putih-hijau",
+ "bad_label": "✕ Mitos",
+ "good_label": "✓ Faktanya",
+ "cover": {
+  "kicker": "Pejabat Pengadaan & PPK",
+  "title": "4 Mitos <span class='acc'>Pengadaan Langsung</span>",
+  "sub": "Yang masih sering dipercaya di kantor, padahal bikin repot saat diperiksa.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Nilai kecil, dokumen bebas”",
+   "bad": "Karena nilainya kecil, berkasnya cukup nota saja.",
+   "good": "Nilai kecil tetap butuh jejak dokumen yang runtut dan bisa ditelusuri."
+  },
+  {
+   "title": "“Harga cukup dari 1 toko”",
+   "bad": "Langsung ambil harga dari penyedia langganan tanpa pembanding.",
+   "good": "Simpan dasar kewajaran harga, misalnya survei atau pembanding yang tercatat."
+  },
+  {
+   "title": "“Serah terima formalitas”",
+   "bad": "Berita acara diteken tanpa cek fisik barangnya.",
+   "good": "Cek jumlah dan spesifikasi dulu, baru tanda tangan serah terima."
+  },
+  {
+   "title": "“Dipecah biar cepat”",
+   "bad": "Satu kebutuhan dipecah jadi beberapa paket supaya prosesnya ringkas.",
+   "good": "Rencanakan kebutuhan sejak awal tahun, jangan memecah paket sejenis."
+  }
+ ],
+ "close": {
+  "title": "Mitos mana yang masih <span class='acc'>berlaku di kantormu?</span>",
+  "sub": "Jawab di komentar. Follow untuk tips pengadaan & keuangan daerah tiap hari."
+ },
+ "swipe_label": ""
+}

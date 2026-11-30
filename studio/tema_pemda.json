@@ -1,0 +1,7 @@
+{
+  "navy-emas": {"--bg":"#0B1B3A","--ink":"#F5F2E8","--gray":"#D2D6E0","--mute":"#8C97AE","--line":"#1C2F57","--card":"#122650","--card2":"#18305F","--acc":"#E3B341","--acc2":"#9CC3FF","--bad":"#FF7A7A","--ok":"#5FD6A0","--glow":"rgba(227,179,65,.15)"},
+  "putih-hijau": {"--bg":"#F6FAF7","--ink":"#10261B","--gray":"#33483D","--mute":"#6B7F73","--line":"#D9E7DE","--card":"#FFFFFF","--card2":"#E8F5EC","--acc":"#14915A","--acc2":"#0E6E8C","--bad":"#C8402F","--ok":"#14915A","--glow":"rgba(20,145,90,.10)"},
+  "gelap-kontras": {"--bg":"#0E0E10","--ink":"#FFFFFF","--gray":"#D4D4D8","--mute":"#8A8A93","--line":"#26262B","--card":"#18181B","--card2":"#1F1F24","--acc":"#FF5A36","--acc2":"#FFD23F","--bad":"#FF5A36","--ok":"#4ADE80","--glow":"rgba(255,90,54,.14)"},
+  "krem-bata": {"--bg":"#F7F0E4","--ink":"#2A1A12","--gray":"#4E3A2E","--mute":"#8A7464","--line":"#E6D8C3","--card":"#FFF9F0","--card2":"#F3E3CE","--acc":"#B4432A","--acc2":"#2F6B5A","--bad":"#B4432A","--ok":"#2F7A4E","--glow":"rgba(180,67,42,.10)"},
+  "biru-toska": {"--bg":"#06303A","--ink":"#EFFBFA","--gray":"#C6E3E2","--mute":"#7FA9AA","--line":"#0E4652","--card":"#0B3D49","--card2":"#0F4B58","--acc":"#3EE6C8","--acc2":"#FFC857","--bad":"#FF8A7A","--ok":"#3EE6C8","--glow":"rgba(62,230,200,.14)"}
+}

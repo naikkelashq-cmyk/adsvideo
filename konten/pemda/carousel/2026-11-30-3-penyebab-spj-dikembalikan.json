@@ -1,0 +1,32 @@
+{
+ "slug": "3-penyebab-spj-dikembalikan",
+ "brand": "PEMDA NAIK KELAS", "brand_mark": "P", "handle": "@pemdanaikkelas",
+ "theme": "navy-emas",
+ "cover": {
+  "kicker": "Bendahara & PPTK",
+  "title": "3 Penyebab SPJ <span class='acc'>Dikembalikan</span> Verifikator",
+  "sub": "Bukan karena kurang kerja keras, tapi karena hal kecil yang terlewat.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Tanggal bukti tidak urut",
+   "bad": "Nota, kuitansi, dan berita acara tanggalnya saling mendahului.",
+   "good": "Susun kronologis: pesan → terima barang → bayar. Cek sebelum diserahkan."
+  },
+  {
+   "title": "Tanda tangan belum lengkap",
+   "bad": "Satu pejabat lupa paraf, berkas langsung balik ke meja kamu.",
+   "good": "Pakai lembar cek tanda tangan per berkas, centang sebelum diajukan."
+  },
+  {
+   "title": "Rincian tak cocok kode rekening",
+   "bad": "Belanja dicatat di rekening yang namanya tidak sesuai jenis belanjanya.",
+   "good": "Cocokkan uraian belanja dengan DPA sejak awal, bukan saat SPJ jadi."
+  }
+ ],
+ "close": {
+  "title": "Nomor berapa yang paling <span class='acc'>sering kejadian?</span>",
+  "sub": "Tulis di komentar. Simpan & kirim ke rekan sekantor biar SPJ berikutnya lolos sekali jalan."
+ }
+}
