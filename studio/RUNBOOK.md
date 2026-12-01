@@ -1,7 +1,7 @@
 # Runbook — Konten Harian Motion Graphic Naik Kelas HQ
 
 Video edukasi/motivasi 9:16, ±30 detik, faceless, dark navy (brand `nkhq`), suara Gemini **Achernar**, caption karaoke.
-Diposting ke Instagram @naik_kelas_id (Reels) + Threads @naikkelas_hq lewat **Repliz** (konektor MCP `repliz`). Buffer tidak dipakai lagi.
+Diposting ke Instagram @naik_kelas_id (Reels) + Threads @naikkelas_hq lewat Buffer (video 15:00 masih Buffer sampai Threads @naikkelas_hq tersambung di Repliz; carousel 10:00 sudah lewat Repliz).
 
 ## Environment (wajib di-export di setiap command)
 ```
@@ -21,10 +21,8 @@ Cek path headless_shell dengan `ls /opt/pw-browsers/` kalau versinya berubah.
    `python3 work/<slug>.py work/words.json work/voice.wav proj_<slug> portrait nkhq`
 7. Render: `cd proj_<slug> && npx hyperframes render -o renders/final.mp4` (±3 menit). QC: ambil 9 frame dengan ffmpeg, Read, cek teks terpotong/tumpang tindih/keluar layar. Perbaiki lalu render ulang.
 8. Simpan ke repo: `konten/YYYY-MM-DD-<slug>.mp4` + thumbnail `.jpg`, tambah baris di `konten/LOG.md`, commit & push ke main. URL publik: `https://raw.githubusercontent.com/naikkelashq-cmyk/adsvideo/main/konten/<file>`
-9. Repliz — lihat bagian **Posting lewat Repliz** di bawah. Dua jadwal, `scheduleAt` hari ini `08:00:00.000Z` (= 15:00 WIB):
-   - Instagram @naik_kelas_id: `type "video"` (Reels), `additionalInfo.isShareToFeed: true`, caption IG penuh + hashtag.
-   - Threads @naikkelas_hq: `type "video"`, caption ringkas tanpa hashtag (≤500 karakter).
-   - `medias: [{type "video", url: <URL jsDelivr>, thumbnail: <URL raw .jpg>, customThumbnail: true}]`.
+9. Buffer (org "My organization"): Instagram channel `6ad5cdc9778b240e2f55b00a` (reel, shouldShareToFeed true) + Threads channel `6ad5d2fa778b240e2f55ea40` (post, tanpa hashtag), mode customScheduled, dueAt hari ini 15:00:00+07:00.
+   (Nanti pindah ke Repliz: dua jadwal `type "video"`, `scheduleAt` `08:00:00.000Z`, IG `additionalInfo.isShareToFeed: true`, `medias: [{type "video", url: <URL jsDelivr>, thumbnail: <URL raw .jpg>, customThumbnail: true}]` — lihat bagian **Posting lewat Repliz**.)
 
 ## Pelajaran
 - Decoder PyAV faster-whisper error → transcribe_words.py sudah decode via ffmpeg.
@@ -50,13 +48,13 @@ Carousel IG 4:5 (1080x1350), **5 slide**: sampul + teaser, 3 slide poin (kartu "
 3. Simpan ke `konten/carousel/YYYY-MM-DD-<slug>-NN.jpg`, tambah baris di `konten/LOG_CAROUSEL.md`, commit & push, cek URL raw status 200.
 4. Repliz — lihat bagian **Posting lewat Repliz** di bawah. Dua jadwal, `scheduleAt` hari ini `03:00:00.000Z` (= 10:00 WIB):
    - Instagram @naik_kelas_id: `type "album"`, `medias` = 5 image berurutan (url raw GitHub, `alt` singkat per slide), caption IG + hashtag.
-   - Threads @naikkelas_hq: `type "album"`, `medias` sama, caption ringkas tanpa hashtag (≤500 karakter).
+   - Threads @naikkelas_hq: belum tersambung di Repliz → untuk sementara carousel TIDAK diposting ke Threads (Buffer tidak dipakai lagi). Begitu akunnya tersambung: `type "album"`, `medias` sama, caption ringkas tanpa hashtag (≤500 karakter).
 
 ---
 
 # Posting lewat Repliz (pengganti Buffer)
 
-Semua jadwal posting dibuat dengan konektor MCP `repliz` (`repliz_create_schedule`). Tidak perlu API key atau env var di repo: akses Repliz lewat konektor yang tersambung di akun Claude Sultan (rutinitas harus menyertakan konektor `repliz`).
+Jadwal posting lewat Repliz dibuat dengan konektor MCP `repliz` (`repliz_create_schedule`). Tidak perlu API key atau env var di repo: akses Repliz lewat konektor yang tersambung di akun Claude Sultan (rutinitas harus menyertakan konektor `repliz`).
 
 **Akun** — cari tiap run dengan `repliz_list_accounts` (`types ["instagram"]` / `["threads"]`, `status "connected"`), cocokkan `username`:
 - Instagram: `naik_kelas_id`
