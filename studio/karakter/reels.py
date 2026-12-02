@@ -46,9 +46,18 @@ def auto_dur(sc):
     return round(min(9.0, max(3.2, base + words(txt) * 0.30)), 2)
 
 
+def split_sent(t):
+    return [x.strip() for x in re.split(r"(?<=[.?!])\s+", t.strip()) if x.strip()]
+
+
 class R:
-    def __init__(self, spec):
+    def __init__(self, spec, voice_dir=None):
         self.spec = spec
+        self.voice_dir = voice_dir
+        self.W = None
+        if voice_dir:
+            d = json.load(open(os.path.join(voice_dir, "words.json")))
+            self.W = d["words"] if isinstance(d, dict) else d
         self.b = BRANDS[spec.get("brand", "pemda")]
         self.html, self.js, self.css = [], [], []
         self.t = 0.0
@@ -289,13 +298,45 @@ class R:
         self.js.append(js)
 
     # ---------- build ----------
+    def vo_timing(self):
+        """Durasi scene & subtitle dari words.json (urutan kata = gabungan sc['vo'])."""
+        scs = self.spec["scenes"]
+        k, starts, subs = 0, [], []
+        for sc in scs:
+            n = len(sc.get("vo", "").split())
+            starts.append(self.W[min(k, len(self.W) - 1)]["start"])
+            for sent in split_sent(sc.get("vo", "")):
+                subs.append((sent, self.W[min(k, len(self.W) - 1)]["start"]))
+                k += len(sent.split())
+        starts[0] = 0.0
+        end = round(self.W[-1]["end"] + 1.2, 2)
+        durs = [round((starts[i + 1] if i + 1 < len(starts) else end) - max(0, starts[i] - (0 if i == 0 else 0.15)), 2) for i in range(len(starts))]
+        # mulai scene 0,15 dtk sebelum kata pertamanya
+        self._starts = [0.0] + [round(x - 0.15, 2) for x in starts[1:]]
+        durs = [round((self._starts[i + 1] if i + 1 < len(self._starts) else end) - self._starts[i], 2) for i in range(len(self._starts))]
+        self._subs = [(t, round(a, 2), round(subs[j + 1][1] - 0.05, 2) if j + 1 < len(subs) else end) for j, (t, a) in enumerate(subs)]
+        return durs, end
+
     def build(self, out):
+        durs = None
+        if self.W:
+            durs, _ = self.vo_timing()
         for i, sc in enumerate(self.spec["scenes"]):
             sid = f"s{i+1}"
-            dur = sc.get("dur") or auto_dur(sc)
+            dur = durs[i] if durs else (sc.get("dur") or auto_dur(sc))
+            if durs:
+                self.t = self._starts[i]
             getattr(self, "s_" + sc["type"])(sc, sid, dur)
             self.t += dur
         END = round(self.t, 2)
+        subs_html, subs_js, audio = "", "", ""
+        if self.W:
+            subs_html = "".join(f'<div class="vsub" id="u{j}"><span>{t}</span></div>' for j, (t, a, b) in enumerate(self._subs))
+            subs_html = f'<div id="vsubs" class="clip" data-start="0" data-duration="{END}" data-track-index="3">{subs_html}</div>'
+            subs_js = "".join(f'tl.set("#u{j}",{{opacity:1}},{a});' + (f'tl.set("#u{j}",{{opacity:0}},{b});' if b < END else "") for j, (t, a, b) in enumerate(self._subs))
+            audio = f'<audio id="vo" data-start="0" data-duration="{END}" data-track-index="2" data-volume="1" src="assets/voice.wav"></audio>'
+            os.makedirs(f"{out}/assets", exist_ok=True)
+            shutil.copy(os.path.join(self.voice_dir, "voice.wav"), f"{out}/assets/voice.wav")
         b = self.b
         brand_tag = (f'<div id="brand" class="clip" data-start="0" data-duration="{END}" data-track-index="4">'
                      f'<div class="btag"><span class="bm">{b["name"][0]}</span>{b["name"]}</div></div>')
@@ -306,10 +347,13 @@ class R:
 <div id="root" data-composition-id="main" data-start="0" data-duration="{END}" data-width="1080" data-height="1920">
 {chr(10).join(self.html)}
 {brand_tag}
+{subs_html}
+{audio}
 </div><script>
 const tl = gsap.timeline({{ paused: true }});
 {chr(10).join(self.js)}
 tl.from("#brand .btag",{{y:-60,opacity:0,duration:.4}},0.1);
+{subs_js}
 window.__timelines = window.__timelines || {{}}; window.__timelines["main"] = tl; tl.seek(0);
 </script></body></html>'''
         os.makedirs(f"{out}/assets", exist_ok=True)
@@ -382,6 +426,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF2F5}
 .dr i{width:120px;height:12px;border-radius:6px;background:#E1E7EC}
 .stamp{position:absolute;right:-40px;bottom:-40px;border:9px solid;border-radius:18px;padding:12px 26px;font:900 64px "Inter Display",Inter;transform:rotate(-12deg);background:rgba(255,255,255,.94);letter-spacing:.04em}
 .dcap{position:absolute;left:60px;right:60px;top:790px;text-align:center;font:900 54px/1.1 "Inter Display",Inter;color:#fff;background:$DARK;border-radius:26px;padding:22px 30px}
+/* subtitle VO */
+.vsub{position:absolute;left:70px;right:70px;top:1560px;text-align:center;opacity:0}
+.vsub span{background:rgba(16,35,26,.9);color:#fff;font:700 42px/1.5 Inter;padding:6px 18px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* product */
 .pglow{position:absolute;left:140px;top:240px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
 .pmk{position:absolute;left:190px;top:250px;width:700px;height:700px;border-radius:40px;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden}
@@ -402,6 +449,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF2F5}
 .pl.a{background:$ACC;color:$DARK}.pl.b{border:3px solid $ACC;color:$ACC}
 '''
 
+def naskah(spec):
+    """Gabungan teks VO semua scene (untuk TTS)."""
+    return " ".join(sc.get("vo", "").strip() for sc in spec["scenes"] if sc.get("vo"))
+
+
 if __name__ == "__main__":
-    spec = json.load(open(sys.argv[1]))
-    R(spec).build(sys.argv[2])
+    # python3 reels.py spec.json proj_dir [voice_dir]   (voice_dir berisi voice.wav + words.json)
+    # python3 reels.py --naskah spec.json > naskah.txt
+    if sys.argv[1] == "--naskah":
+        print(naskah(json.load(open(sys.argv[2]))))
+    else:
+        spec = json.load(open(sys.argv[1]))
+        R(spec, sys.argv[3] if len(sys.argv) > 3 else None).build(sys.argv[2])

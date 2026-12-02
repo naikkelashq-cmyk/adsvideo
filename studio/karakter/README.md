@@ -61,3 +61,11 @@ Contoh: `contoh/promo_slides_nkhq_rekam_medis.json`.
 - Unduh mockup: `curl -s -o /tmp/produk.webp <image>` (cdn.daekan.app bisa diakses).
 - Deskripsi produk di Daekan kosong → isi paket WAJIB dibaca dari teks mockup (Read gambar) dan/atau LP produk (daekans list_landing_pages search nama → get_landing_page_json). Jangan mengarang isi, angka, testimoni, atau klaim.
 - Jangan ulang klaim menakutkan dari mockup (mis. "gaji dipotong 50%") di teks video kecuali sudah diverifikasi sumber resmi.
+
+## VOICE-OVER (gaya mgchar, Sultan 2 Des: Reels karakter pakai VO)
+1. Tiap scene diberi `"vo": "kalimat yang diucapkan"` (1–2 kalimat pendek, total 70–100 kata ≈ 30–40 dtk).
+2. `python3 studio/karakter/reels.py --naskah spec.json > work/naskah.txt`
+3. Suara: `set -a; . ~/studio-video/.env.gemini; set +a; python3 studio/tts_gemini.py work/naskah.txt work/voice.wav Achernar "perempuan muda Indonesia, suara halus, lembut dan hangat, enak didengar, tempo santai dan jelas. Singkatan dieja per huruf."`
+4. Timing: `python3 studio/transcribe_words.py work/voice.wav work/naskah.txt work/words.json small` (export HF_HUB_DISABLE_XET=1)
+5. Build: `python3 studio/karakter/reels.py spec.json /tmp/proj work` → durasi scene & subtitle per kalimat otomatis dari suara.
+6. Posting: lagu IG tetap boleh, volume {music 15, video 100}.
