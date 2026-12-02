@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA KAMAR OPERASI", "title": "Formulir SSC tercentang semua, tapi <b>time out-nya beneran jalan?</b>", "sub": "Geser, ada yang bisa bikin kerjamu lebih ringan."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Penandaan lokasi beda-beda antar operator", "Penundaan operasi elektif dicatat dari perkiraan", "Kewenangan & sertifikat tim tidak terlacak"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Kamar Operasi 2026", "tagline": "Dokumen kerja OK siap edit, format baku"},
+  "isi": {"title": "Isi paketnya", "items": ["6 dokumen pedoman, kebijakan & program", "36 SPO kamar operasi siap edit", "8 instrumen supervisi praktik SSC", "Paket kredensial & penilaian kinerja", "Register Operasi Excel otomatis"]},
+  "cta": {"title": "Rapikan dokumen OK sebelum telusur berikutnya", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}

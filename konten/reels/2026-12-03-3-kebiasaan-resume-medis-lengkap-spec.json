@@ -1,0 +1,29 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "rekam_medis", "char": "perekam_medis", "mood": "sad", "papers": true,
+   "kicker": "REKAM MEDIS", "title": "Resume medis <b>balik lagi ke ruangan?</b>",
+   "vo": "Resume medis pasien pulang, balik lagi ke ruangan karena belum lengkap?"},
+  {"type": "dialog", "bg": "rekam_medis",
+   "left": {"char": "perekam_medis", "mood": "happy"}, "right": {"char": "dokter", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Dok, diagnosis utamanya belum ditulis."},
+             {"who": "right", "text": "Lho… kemarin kelewat."}],
+   "vo": "Petugas rekam medis bilang, Dok, diagnosis utamanya belum ditulis. Lho, kemarin kelewat."},
+  {"type": "point", "bg": "nurse_station", "char": "dokter", "num": "01",
+   "title": "Diagnosis lengkap & jelas", "text": "Tulis lengkap, hindari singkatan yang tidak baku.",
+   "vo": "Pertama, tulis diagnosis lengkap dan jelas. Hindari singkatan yang tidak baku."},
+  {"type": "point", "bg": "nurse_station", "char": "perawat", "num": "02",
+   "title": "Catat tindakan yang nyata", "text": "Tindakan yang benar-benar dilakukan, lengkap dengan tanggalnya.",
+   "vo": "Kedua, catat tindakan yang benar-benar dilakukan, lengkap dengan tanggalnya."},
+  {"type": "point", "bg": "bangsal_rs", "char": "dokter_wanita", "num": "03",
+   "title": "Cek sebelum pasien pulang", "text": "Resume dicek dan ditandatangani dokter sebelum pasien pulang.",
+   "vo": "Ketiga, pastikan resume dicek dan ditandatangani dokter sebelum pasien pulang."},
+  {"type": "doc", "bg": "rekam_medis", "char": "perekam_medis",
+   "doc_title": "RESUME MEDIS PULANG", "rows": ["Diagnosis utama", "Tindakan & tanggal", "Obat pulang", "Tanda tangan dokter"],
+   "stamp": "LENGKAP ✓", "good": true, "caption": "Lengkap sejak awal, nggak bolak-balik.",
+   "vo": "Hasilnya, berkas lengkap sejak awal, nggak bolak-balik lagi."},
+  {"type": "cta", "bg": "rs_luar", "chars": ["dokter", "perekam_medis", "perawat"],
+   "title": "Simpan & bagikan ke tim ruanganmu", "sub": "Follow @naik_kelas_id untuk tips nakes",
+   "vo": "Simpan konten ini dan bagikan ke tim ruanganmu. Follow untuk tips nakes tiap hari."}
+ ]
+}
