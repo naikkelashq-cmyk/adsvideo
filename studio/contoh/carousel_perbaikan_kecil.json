@@ -1,0 +1,32 @@
+{
+ "slug": "3-cara-mulai-perbaikan-kecil-di-unit",
+ "cover": {
+  "kicker": "Motivasi Naik Kelas",
+  "title": "3 Cara Memulai <span class='acc'>Perbaikan Kecil</span> di Unitmu",
+  "sub": "Tak perlu menunggu jabatan untuk mulai membuat perbedaan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Menunggu ada perintah dulu",
+   "bad": "Melihat masalah berulang, tapi diam karena merasa itu bukan wewenangmu.",
+   "good": "Catat masalahnya, lalu usulkan satu langkah kecil yang bisa kamu mulai sendiri."
+  },
+  {
+   "title": "Mau langsung ubah semuanya",
+   "bad": "Ide besar sekaligus, tim kewalahan dan perubahannya berhenti di minggu kedua.",
+   "good": "Pilih satu perbaikan kecil, coba seminggu di satu shift, lalu lihat hasilnya."
+  },
+  {
+   "title": "Hasilnya tidak diceritakan",
+   "bad": "Perbaikan berjalan, tapi atasan dan rekan tidak tahu itu hasil usahamu.",
+   "good": "Catat sebelum dan sesudahnya, lalu ceritakan singkat di rapat atau operan."
+  }
+ ],
+ "close": {
+  "title": "Perbaikan kecil apa yang bisa kamu mulai <span class='acc'>minggu ini?</span>",
+  "sub": "Tulis di komentar. Simpan carousel ini sebagai pengingat."
+ },
+ "bad_label": "✕ Menunggu",
+ "good_label": "✓ Mulai kecil"
+}
