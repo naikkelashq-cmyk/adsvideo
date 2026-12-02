@@ -1,0 +1,19 @@
+{
+  "brand": "pemda",
+  "scenes": [
+    {"type": "hook", "bg": "kantor_keuangan", "char": "bendahara", "mood": "sad", "papers": true,
+     "kicker": "BENDAHARA SKPD", "title": "Disodori SKTJM, <b>langsung tanda tangan?</b>"},
+    {"type": "dialog", "bg": "ruang_rapat",
+     "left": {"char": "auditor", "mood": "happy"}, "right": {"char": "bendahara_batik", "mood": "sad"},
+     "lines": [{"who": "left", "text": "Ada kekurangan kas yang harus dipertanggungjawabkan, Bu."},
+               {"who": "right", "text": "Saya harus gimana, Pak?"}]},
+    {"type": "checklist", "bg": "kantor_keuangan", "char": "bendahara", "title": "Sebelum panik, pahami dulu",
+     "items": ["Alur TGR dari awal", "Hak keberatan Anda", "Konsekuensi berjenjang", "Self-audit risiko"]},
+    {"type": "product", "image": "/tmp/produk.webp", "char": "bendahara", "badge": "PROMO",
+     "name": "Bendahara Aman dari TGR", "price": "149.000", "normal_price": "1.899.000",
+     "bullets": ["Alur TGR & hak bendahara", "Konsekuensi berjenjang", "Self-audit sebelum temuan"]},
+    {"type": "cta", "bg": "kantor_dinas_luar", "chars": ["bendahara", "pptk"],
+     "title": "Lindungi diri sebelum ada temuan", "sub": "Info & order lewat link di bio",
+     "pills": ["Link di bio", "Follow @pemdanaikkelas"]}
+  ]
+}

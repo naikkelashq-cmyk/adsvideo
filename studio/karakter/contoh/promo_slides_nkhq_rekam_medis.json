@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA INSTALASI REKAM MEDIS", "title": "RME sudah jalan, tapi dokumennya <b>belum siap audit?</b>", "sub": "Geser, ada yang bisa bikin kerjamu lebih ringan."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["SPO lama belum menyesuaikan RME", "Integrasi SATUSEHAT belum ada pedomannya", "Monitoring kepatuhan masih manual"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Instalasi Rekam Medis & SATUSEHAT 2026", "tagline": "Dokumen siap pakai untuk RME terintegrasi SATUSEHAT"},
+  "isi": {"title": "Isi paketnya", "items": ["SK, pedoman & 25 SPO terperinci", "10 formulir kunci", "5 Excel otomatis untuk monitoring", "5 instrumen supervisi", "Checklist kepatuhan & telusur 12 area"]},
+  "cta": {"title": "Siapkan sebelum audit berikutnya", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}

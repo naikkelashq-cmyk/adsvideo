@@ -26,7 +26,8 @@ Nakes: bangsal_rs, nurse_station, farmasi, rekam_medis, puskesmas_luar, rs_luar
 | compare | bad, good, bad_label, good_label, char (sedih→senang) | mitos-fakta, salah-benar, sebelum-sesudah |
 | checklist | title, items (3–5, ≤34 karakter) | checklist sebelum X |
 | doc | doc_title, rows (3–5), stamp ("LOLOS ✓"/"DIKEMBALIKAN"), good true/false, caption | hasil akhir/konsekuensi |
-| cta | chars (1–3), title, sub | penutup, selalu scene terakhir |
+| cta | chars (1–3), title, sub, pills (opsional, mis. ["Link di bio","Follow @..."]) | penutup, selalu scene terakhir |
+| product | image (path lokal mockup), name, price, normal_price, badge, bullets (≤3, ≤30 karakter), char | PROMO: scene ke-2 dari akhir |
 
 Durasi otomatis dari jumlah kata (boleh `"dur"`). Target total 22–40 detik, 5–8 scene.
 Jangan pakai emoji di teks (tidak ada font emoji di renderer); ✓ ✕ → aman.
@@ -44,3 +45,19 @@ QC: ambil frame tiap scene (ffmpeg -ss), gabung jadi contact sheet, Read. Cek te
 ## Catatan
 - Lengan dianimasikan dengan `svgOrigin` (bukan transformOrigin) — sudah diurus reels.py.
 - Video ke IG lewat Repliz WAJIB pakai URL jsDelivr dengan hash commit (raw GitHub ditolak IG, error 2207082).
+
+## PROMO
+### Reels karakter promo
+Alur: hook (masalah profesi) → dialog/checklist/compare (rasa sakitnya) → **product** → cta (pills: "Link di bio").
+Contoh: `contoh/promo_reels_pemda_tgr.json`.
+
+### Carousel promo = slideshow Reels (supaya bisa pakai lagu viral IG)
+`python3 studio/karakter/promo_slides.py spec.json out/` → out/slide-01..05.jpg, out/final.mp4 (1080x1920, h264+aac), out/cover.jpg (±18 dtk).
+5 slide: hook → pain (3 poin) → produk (mockup) → isi paket (3–5 poin) → CTA harga.
+Contoh: `contoh/promo_slides_nkhq_rekam_medis.json`.
+
+### Aturan data produk
+- Ambil dari Daekan: list_products → get_product (name, image, details.discount_price, details.normal_price). Harga format "149.000".
+- Unduh mockup: `curl -s -o /tmp/produk.webp <image>` (cdn.daekan.app bisa diakses).
+- Deskripsi produk di Daekan kosong → isi paket WAJIB dibaca dari teks mockup (Read gambar) dan/atau LP produk (daekans list_landing_pages search nama → get_landing_page_json). Jangan mengarang isi, angka, testimoni, atau klaim.
+- Jangan ulang klaim menakutkan dari mockup (mis. "gaji dipotong 50%") di teks video kecuali sudah diverifikasi sumber resmi.

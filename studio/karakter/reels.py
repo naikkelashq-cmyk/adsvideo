@@ -40,9 +40,9 @@ def words(s):
 
 def auto_dur(sc):
     t = sc.get("type")
-    txt = " ".join(str(sc.get(k, "")) for k in ("kicker", "title", "text", "bad", "good", "sub", "doc_title"))
-    txt += " " + " ".join(sc.get("items", []) + sc.get("rows", []) + [l["text"] for l in sc.get("lines", [])])
-    base = {"hook": 2.2, "dialog": 1.6, "point": 1.6, "compare": 2.4, "checklist": 2.0, "doc": 2.6, "cta": 2.4}.get(t, 2.0)
+    txt = " ".join(str(sc.get(k, "")) for k in ("kicker", "title", "text", "bad", "good", "sub", "doc_title", "name"))
+    txt += " " + " ".join(sc.get("items", []) + sc.get("rows", []) + sc.get("bullets", []) + [l["text"] for l in sc.get("lines", [])])
+    base = {"hook": 2.2, "dialog": 1.6, "point": 1.6, "compare": 2.4, "checklist": 2.0, "doc": 2.6, "cta": 2.4, "product": 3.0}.get(t, 2.0)
     return round(min(9.0, max(3.2, base + words(txt) * 0.30)), 2)
 
 
@@ -53,6 +53,7 @@ class R:
         self.html, self.js, self.css = [], [], []
         self.t = 0.0
         self.n = 0
+        self.assets = []
 
     # ---------- util ----------
     def uid(self, p):
@@ -109,7 +110,9 @@ class R:
 
     def add_scene(self, sid, dur, inner, cls="", trans="slide"):
         a = round(self.t, 2)
-        self.html.append(f'<div id="{sid}" class="sc clip {cls}" data-start="{a}" data-duration="{dur}" data-track-index="0">{inner}</div>')
+        last = len(self.html) + 1 == len(self.spec["scenes"])
+        hold = dur if last else round(dur + 0.6, 2)   # tumpang tindih supaya transisi tidak menampilkan layar kosong
+        self.html.append(f'<div id="{sid}" class="sc clip {cls}" data-start="{a}" data-duration="{hold}" data-track-index="0">{inner}</div>')
         if a > 0:
             if trans == "slide":
                 self.js.append(f'tl.from("#{sid}",{{x:1080,duration:.38,ease:"power3.out"}},{a:.2f});')
@@ -248,14 +251,41 @@ class R:
             cids.append(c); inner += w
         inner += (f'<div class="ctac" id="{sid}c"><div class="ct">{sc.get("title","Simpan buat pegangan")}</div>'
                   f'<div class="cs">{sc.get("sub","")}</div>'
-                  f'<div class="pills"><span class="pl a" id="{sid}p1">Simpan</span><span class="pl b" id="{sid}p2">Follow {self.b["handle"]}</span></div></div>')
+                  f'<div class="pills">' + "".join(f'<span class="pl {"a" if j==0 else "b"}" id="{sid}p{j+1}">{t}</span>' for j, t in enumerate(sc.get("pills", ["Simpan", "Follow " + self.b["handle"]]))) + '</div></div>')
         a = self.add_scene(sid, dur, inner, trans=sc.get("trans", "circle"))
         js = (f'tl.from("#{sid}c",{{y:-300,opacity:0,duration:.5,ease:"back.out(1.5)"}},{a+.2:.2f});'
               f'tl.from("#{sid} .pl",{{scale:0,duration:.35,stagger:.2,ease:"back.out(3)"}},{a+.8:.2f});'
-              f'tl.to("#{sid}p2",{{scale:1.07,duration:.35,yoyo:true,repeat:{int(dur)},ease:"sine.inOut"}},{a+1.5:.2f});')
+              f'tl.to("#{sid} .pl:last-child",{{scale:1.07,duration:.35,yoyo:true,repeat:{int(dur)},ease:"sine.inOut"}},{a+1.5:.2f});')
         for i, c in enumerate(cids):
             js += f'tl.from("#w{c}",{{y:900,duration:.5,ease:"back.out(1.3)"}},{a+.25+.15*i:.2f});'
             js += self.wave(c, a + 1.0 + .25 * i, "R" if i % 2 == 0 else "L", 2) + self.life(c, a + .9, a + dur)
+        self.js.append(js)
+
+    def s_product(self, sc, sid, dur):
+        """Scene promo: mockup produk + harga + 3 poin isi, karakter menunjuk.
+        sc: image (path lokal jpg/png/webp), name, price ("149.000"), normal_price ("499.000" opsional),
+            badge ("PROMO HARI INI" opsional), bullets [≤3], char."""
+        img = f"assets/{sid}_produk.png"
+        self.assets.append((sc["image"], img))
+        cid, cw = self.person(sc.get("char", "bendahara"), 700, 0.92, "happy")
+        bl = "".join(f'<div class="pb" id="{sid}b{i}"><span>✓</span>{b}</div>' for i, b in enumerate(sc.get("bullets", [])[:3]))
+        price = ""
+        if sc.get("price"):
+            np_ = f'<s>Rp{sc["normal_price"]}</s>' if sc.get("normal_price") else ""
+            price = f'<div class="pp" id="{sid}pp">{np_}<b>Rp{sc["price"]}</b></div>'
+        badge = f'<div class="pbad" id="{sid}bd">{sc["badge"]}</div>' if sc.get("badge") else ""
+        inner = (f'<div class="pglow"></div><div class="pmk" id="{sid}m"><img src="{img}"></div>{badge}'
+                 f'<div class="pname" id="{sid}n">{sc["name"]}</div>{price}<div class="pbl">{bl}</div>' + cw)
+        a = self.add_scene(sid, dur, inner, cls="dark", trans=sc.get("trans", "circle"))
+        js = (f'tl.from("#{sid}m",{{scale:.2,rotation:-14,opacity:0,duration:.6,ease:"back.out(1.6)"}},{a+.2:.2f});'
+              f'tl.to("#{sid}m",{{y:-14,duration:.9,yoyo:true,repeat:{int(dur)},ease:"sine.inOut"}},{a+.9:.2f});'
+              f'tl.from("#{sid}n",{{y:40,opacity:0,duration:.35}},{a+.6:.2f});'
+              f'tl.from("#{sid} .pb",{{x:-80,opacity:0,duration:.3,stagger:.35}},{a+1.1:.2f});'
+              + self.enter(cid, a + .3, "right") + self.point_up(cid, a + 1.0, 1.6, "L") + self.life(cid, a + 1.0, a + dur))
+        if sc.get("price"):
+            js += f'tl.from("#{sid}pp",{{scale:0,duration:.4,ease:"back.out(3)"}},{a+1.0+.35*len(sc.get("bullets",[])[:3]):.2f});'
+        if sc.get("badge"):
+            js += f'tl.from("#{sid}bd",{{scale:2.4,opacity:0,rotation:20,duration:.35,ease:"power4.in"}},{a+.7:.2f});'
         self.js.append(js)
 
     # ---------- build ----------
@@ -284,6 +314,9 @@ window.__timelines = window.__timelines || {{}}; window.__timelines["main"] = tl
 </script></body></html>'''
         os.makedirs(f"{out}/assets", exist_ok=True)
         open(f"{out}/index.html", "w").write(html)
+        for src, dst in self.assets:
+            from PIL import Image
+            Image.open(src).convert("RGBA").save(f"{out}/{dst}")
         g = glob.glob(os.path.expanduser("~/studio-video/node_modules/gsap/dist/gsap.min.js"))
         if g:
             shutil.copy(g[0], f"{out}/assets/gsap.min.js")
@@ -304,6 +337,7 @@ CSS = r'''
 html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF2F5}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Inter",sans-serif;color:#10231A}
 .sc{position:absolute;inset:0;overflow:hidden;background:#EEF2F5}
+.sc.dark{background:radial-gradient(circle at 50% 35%,$ACC2 0%,$DARK 70%)}
 .bgw{position:absolute;inset:0}
 .cw{position:absolute;width:300px;height:720px;transform-origin:50% 100%}
 .chr{overflow:visible}
@@ -348,6 +382,17 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF2F5}
 .dr i{width:120px;height:12px;border-radius:6px;background:#E1E7EC}
 .stamp{position:absolute;right:-40px;bottom:-40px;border:9px solid;border-radius:18px;padding:12px 26px;font:900 64px "Inter Display",Inter;transform:rotate(-12deg);background:rgba(255,255,255,.94);letter-spacing:.04em}
 .dcap{position:absolute;left:60px;right:60px;top:790px;text-align:center;font:900 54px/1.1 "Inter Display",Inter;color:#fff;background:$DARK;border-radius:26px;padding:22px 30px}
+/* product */
+.pglow{position:absolute;left:140px;top:240px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
+.pmk{position:absolute;left:190px;top:250px;width:700px;height:700px;border-radius:40px;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden}
+.pmk img{width:700px;height:700px;object-fit:contain}
+.pbad{position:absolute;right:120px;top:230px;background:$BAD;color:#fff;font:900 34px Inter;padding:14px 24px;border-radius:18px;transform:rotate(8deg);box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.pname{position:absolute;left:60px;width:640px;top:985px;text-align:left;color:#fff;font:900 54px/1.08 "Inter Display",Inter;letter-spacing:-.02em}
+.pp{position:absolute;left:60px;top:1120px;display:flex;flex-direction:column;gap:4px;color:#fff}
+.pp s{font:700 34px Inter;color:#D2D6E0}.pp b{font:900 76px "Inter Display",Inter;color:$ACC}
+.pbl{position:absolute;left:60px;width:620px;top:1280px;display:flex;flex-direction:column;gap:14px}
+.pb{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.12);color:#fff;font:800 34px/1.15 Inter;padding:16px 22px;border-radius:18px}
+.pb span{flex:none;width:44px;height:44px;border-radius:12px;background:$OK;color:#fff;font:900 28px/44px Inter;text-align:center}
 /* cta */
 .ctac{position:absolute;left:60px;right:60px;top:280px;background:$DARK;color:#fff;border-radius:40px;padding:44px 40px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.25)}
 .ct{font:900 78px/1.02 "Inter Display",Inter;letter-spacing:-.03em}
