@@ -1,0 +1,46 @@
+# Reels Karakter — motion graphic berkarakter (tanpa AI image, tanpa voice-over)
+
+Reels 9:16 berisi karakter vektor animasi (per profesi) di latar tempat kerja yang sesuai.
+Audio = lagu IG trending yang dipasang lewat Repliz, jadi video cukup punya track AAC senyap.
+
+## File
+- `art.py` — karakter (`PROFESI`) & latar (`BG`). Tambah profesi/latar baru di sini.
+- `reels.py` — spec JSON → `proj/index.html` (HyperFrames + GSAP).
+
+## Karakter (`"char"`)
+Pemda: bendahara, bendahara_batik, pptk, ppk, pejabat_pengadaan, verifikator, kepala_dinas, pengurus_barang,
+auditor, staf_perencanaan, asn_pria
+Nakes: perawat, perawat_pria, kepala_ruangan, bidan, dokter, dokter_wanita, apoteker, kapus, perekam_medis,
+petugas_ppi, direktur_rs, pasien
+
+## Latar (`"bg"`)
+Pemda: kantor_keuangan, ruang_rapat, gudang_aset, loket_pemda, kantor_dinas_luar
+Nakes: bangsal_rs, nurse_station, farmasi, rekam_medis, puskesmas_luar, rs_luar
+
+## Tipe scene
+| type | isi | kapan dipakai |
+|---|---|---|
+| hook | kicker, title (`<b>` = merah), char, mood sad/happy, papers true/false | pembuka, selalu scene 1 |
+| dialog | left/right {char,mood}, lines [{who:"left"/"right", text, mood?}] maks 3 baris | situasi nyata/percakapan kantor |
+| point | num "01", title ≤28 karakter, text ≤90 karakter, char | daftar langkah/tips |
+| compare | bad, good, bad_label, good_label, char (sedih→senang) | mitos-fakta, salah-benar, sebelum-sesudah |
+| checklist | title, items (3–5, ≤34 karakter) | checklist sebelum X |
+| doc | doc_title, rows (3–5), stamp ("LOLOS ✓"/"DIKEMBALIKAN"), good true/false, caption | hasil akhir/konsekuensi |
+| cta | chars (1–3), title, sub | penutup, selalu scene terakhir |
+
+Durasi otomatis dari jumlah kata (boleh `"dur"`). Target total 22–40 detik, 5–8 scene.
+Jangan pakai emoji di teks (tidak ada font emoji di renderer); ✓ ✕ → aman.
+
+## Langkah
+```
+cd ~/studio-video && npm i -s hyperframes@latest gsap@3.14.2   # sekali per sesi
+export HYPERFRAMES_BROWSER_PATH=$(ls -d /opt/pw-browsers/chromium_headless_shell-*/chrome-*/*headless*shell | grep -v '\.' | head -1)
+python3 studio/karakter/reels.py spec.json /tmp/proj
+cd /tmp/proj && ~/studio-video/node_modules/.bin/hyperframes render -o renders/final.mp4      # ±1,5 menit
+ffmpeg -i renders/final.mp4 -f lavfi -i anullsrc=r=44100:cl=stereo -shortest -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -movflags +faststart final.mp4
+```
+QC: ambil frame tiap scene (ffmpeg -ss), gabung jadi contact sheet, Read. Cek teks terpotong/tumpang tindih.
+
+## Catatan
+- Lengan dianimasikan dengan `svgOrigin` (bukan transformOrigin) — sudah diurus reels.py.
+- Video ke IG lewat Repliz WAJIB pakai URL jsDelivr dengan hash commit (raw GitHub ditolak IG, error 2207082).

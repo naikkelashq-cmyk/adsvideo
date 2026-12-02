@@ -1,0 +1,22 @@
+{
+  "brand": "pemda",
+  "scenes": [
+    {"type": "hook", "bg": "kantor_keuangan", "char": "bendahara", "mood": "sad", "papers": true,
+     "kicker": "BENDAHARA SKPD", "title": "SPJ-mu balik lagi <b>untuk ketiga kalinya?</b>"},
+    {"type": "dialog", "bg": "ruang_rapat",
+     "left": {"char": "verifikator", "mood": "happy"}, "right": {"char": "bendahara_batik", "mood": "sad"},
+     "lines": [{"who": "left", "text": "Tanggal kuitansinya kok lebih dulu dari kontrak, Bu?"},
+               {"who": "right", "text": "Waduh… nggak kecek, Bu."}]},
+    {"type": "point", "bg": "kantor_keuangan", "char": "pptk", "num": "01", "title": "Urutkan tanggalnya",
+     "text": "Kontrak → BAST → kuitansi. Cek sebelum diajukan."},
+    {"type": "point", "bg": "kantor_keuangan", "char": "bendahara", "num": "02", "title": "Lengkapi tanda tangan",
+     "text": "Pastikan semua pihak sudah paraf dan tanda tangan."},
+    {"type": "point", "bg": "kantor_keuangan", "char": "ppk", "num": "03", "title": "Cocokkan kode rekening",
+     "text": "Rincian belanja harus sama dengan DPA."},
+    {"type": "doc", "bg": "ruang_rapat", "char": "bendahara", "doc_title": "SPJ GU · DESEMBER",
+     "rows": ["Kuitansi", "Nota / faktur", "BAST", "Bukti setor pajak"], "stamp": "LOLOS ✓", "good": true,
+     "caption": "Sekali ajukan, langsung beres."},
+    {"type": "cta", "bg": "kantor_dinas_luar", "chars": ["pptk", "bendahara", "ppk"],
+     "title": "Simpan buat cek sebelum ajukan SPJ", "sub": "Tips keuangan daerah tiap hari"}
+  ]
+}

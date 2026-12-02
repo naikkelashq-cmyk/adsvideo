@@ -1,0 +1,18 @@
+{
+  "brand": "nkhq",
+  "scenes": [
+    {"type": "hook", "bg": "nurse_station", "char": "kepala_ruangan", "mood": "sad", "papers": true,
+     "kicker": "KEPALA RUANGAN", "title": "Operan jaga cuma <b>“aman semua, Kak”</b>?"},
+    {"type": "dialog", "bg": "bangsal_rs",
+     "left": {"char": "perawat", "mood": "happy"}, "right": {"char": "perawat_pria", "mood": "sad"},
+     "lines": [{"who": "left", "text": "Pasien bed 3 tadi ada keluhan apa?"},
+               {"who": "right", "text": "Eh… tadi nggak dioperkan, Kak."}]},
+    {"type": "checklist", "bg": "nurse_station", "char": "kepala_ruangan", "title": "Operan yang lengkap",
+     "items": ["Kondisi & keluhan terbaru", "Tindakan yang belum selesai", "Risiko jatuh / alergi", "Rencana shift berikutnya"]},
+    {"type": "compare", "bg": "bangsal_rs", "char": "perawat",
+     "bad": "Operan di meja jaga, cuma baca catatan.", "good": "Operan di samping pasien, cek langsung bersama.",
+     "bad_label": "✕ Yang sering terjadi", "good_label": "✓ Lebih aman"},
+    {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "kepala_ruangan", "dokter"],
+     "title": "Simpan buat bahan briefing tim", "sub": "Bagikan ke rekan satu shift"}
+  ]
+}
