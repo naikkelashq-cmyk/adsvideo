@@ -1,0 +1,42 @@
+{
+ "slug": "4-langkah-rapikan-berkas-perjalanan-dinas",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "biru-toska",
+ "bad_label": "✕ Yang bikin repot",
+ "good_label": "✓ Langkahnya",
+ "cover": {
+  "kicker": "ASN yang sering dinas",
+  "title": "4 Langkah <span class='acc'>Rapikan Berkas Dinas</span>",
+  "sub": "Biar SPJ perjalanan dinas nggak bolak-balik ke meja bendahara.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Kumpulkan bukti hari itu",
+   "bad": "Tiket, boarding pass, dan nota hotel tercecer, dicari lagi seminggu kemudian.",
+   "good": "Foto dan masukkan semua bukti ke satu map begitu sampai, hari itu juga."
+  },
+  {
+   "title": "Cocokkan nama & tanggal",
+   "bad": "Nama atau tanggal di tiket dan nota hotel beda dengan surat tugas.",
+   "good": "Cek nama, tanggal, dan tujuan di tiap bukti sama dengan surat tugas."
+  },
+  {
+   "title": "Tulis laporan selagi ingat",
+   "bad": "Laporan perjalanan ditulis mepet batas, isinya jadi seadanya.",
+   "good": "Catat poin hasil kegiatan di hari terakhir, laporan tinggal dirapikan."
+  },
+  {
+   "title": "Serahkan sekali jalan",
+   "bad": "Berkas diserahkan sebagian, sisanya menyusul dan bolak-balik ke bendahara.",
+   "good": "Pakai daftar cek berkas, serahkan ke bendahara saat semuanya lengkap."
+  }
+ ],
+ "close": {
+  "title": "Langkah mana yang <span class='acc'>paling sering kelewat?</span>",
+  "sub": "Jawab di komentar. Follow untuk tips keuangan daerah & simpan buat pegangan."
+ },
+ "swipe_label": ""
+}

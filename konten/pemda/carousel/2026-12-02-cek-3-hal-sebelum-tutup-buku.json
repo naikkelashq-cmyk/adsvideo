@@ -1,0 +1,36 @@
+{
+ "slug": "cek-3-hal-sebelum-tutup-buku",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "krem-bata",
+ "bad_label": "✕ Sering kelewat",
+ "good_label": "✓ Cek ini",
+ "cover": {
+  "kicker": "Bendahara SKPD",
+  "title": "Sebelum Tutup Buku, <span class='acc'>Cek 3 Hal Ini</span>",
+  "sub": "Desember datang cepat. Lebih tenang kalau dicek dari sekarang.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Saldo kas sudah cocok?",
+   "bad": "Saldo BKU beda dengan rekening, baru ketahuan pas tutup buku.",
+   "good": "Cocokkan BKU dengan rekening koran dan kas tunai, catat selisihnya hari itu."
+  },
+  {
+   "title": "Pajak sudah disetor?",
+   "bad": "Pajak sudah dipotong dari pembayaran, tapi bukti setornya belum lengkap.",
+   "good": "Pastikan tiap potongan pajak punya bukti setor sebelum buku ditutup."
+  },
+  {
+   "title": "Ada SPJ menggantung?",
+   "bad": "Kuitansi belanja akhir tahun masih numpuk, belum di-SPJ-kan.",
+   "good": "Daftar belanja yang belum di-SPJ-kan, kejar tanda tangannya minggu ini."
+  }
+ ],
+ "close": {
+  "title": "Sudah centang <span class='acc'>berapa dari 3?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan bendahara biar tutup buku lebih tenang."
+ }
+}
