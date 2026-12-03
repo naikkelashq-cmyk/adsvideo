@@ -1,0 +1,36 @@
+{
+ "slug": "3-tanda-aset-kantor-berantakan",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "gelap-kontras",
+ "bad_label": "⚠ Tanda bahaya",
+ "good_label": "✓ Langkah aman",
+ "cover": {
+  "kicker": "Pengurus Barang",
+  "title": "3 Tanda <span class='acc'>Aset Kantor</span> Mulai Berantakan",
+  "sub": "Kelihatannya sepele, tapi bikin pusing saat inventarisasi.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Barang tanpa label kode",
+   "bad": "Laptop, kursi, AC dipakai tiap hari, tapi labelnya hilang atau belum pernah ditempel.",
+   "good": "Tempel ulang label kode barang, lalu cocokkan dengan daftar barang ruangan."
+  },
+  {
+   "title": "Pindah ruang tanpa catatan",
+   "bad": "Barang dipindah antar ruang atau bidang, tapi daftar barang ruangan tidak ikut diubah.",
+   "good": "Catat setiap perpindahan hari itu juga, minta paraf penerima di ruang baru."
+  },
+  {
+   "title": "Barang rusak dibiarkan",
+   "bad": "Barang rusak menumpuk di gudang tanpa laporan, di catatan kondisinya masih “baik”.",
+   "good": "Laporkan barang rusak ke atasan dan perbarui catatan kondisinya."
+  }
+ ],
+ "close": {
+  "title": "Tanda mana yang <span class='acc'>ada di kantormu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke pengurus barang di kantormu."
+ }
+}

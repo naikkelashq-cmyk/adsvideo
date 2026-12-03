@@ -20,6 +20,8 @@ BRANDS = {
     "daekan":  dict(bg="#09090C", ink="#F5F4F7", gray="#D2CED6", mute="#8D8A95", line="#23222B",
                     card="#121218", card2="#191921", acc="#FAA626", acc2="#FFC56B", ok="#3DD68C",
                     logo="daekan/logo.png", icon="daekan/icon.png", wordmark="daekan/wordmark.png"),
+    "pemda":   dict(bg="#0B1B3A", ink="#F5F2E8", gray="#D2D6E0", mute="#8C97AE", line="#1C2F57",
+                    card="#122650", card2="#18305F", acc="#E3B341", acc2="#9CC3FF", ok="#5FD6A0", logo=None),
 }
 SIZES = {"portrait": (1080, 1920), "landscape": (1920, 1080), "square": (1080, 1080)}
 # area konten utama (stage) & caption per format
