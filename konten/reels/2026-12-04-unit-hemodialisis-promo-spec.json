@@ -1,0 +1,23 @@
+{
+  "brand": "nkhq",
+  "scenes": [
+    {"type": "hook", "bg": "bangsal_rs", "char": "kepala_ruangan", "mood": "sad", "papers": true,
+     "kicker": "KEPALA RUANG HEMODIALISIS", "title": "Dokumen unit HD <b>siap diperiksa besok?</b>",
+     "vo": "Kepala ruang hemodialisis, kalau dokumen unitmu diperiksa besok, sudah siap?"},
+    {"type": "checklist", "bg": "nurse_station", "char": "perawat", "mood": "sad", "title": "Yang sering bolong",
+     "items": ["Rasio perawat per shift", "Catatan uji air", "Register reuse dialiser"],
+     "vo": "Yang sering bolong: rasio perawat per shift tidak direkap, uji air tidak rutin dicatat, reuse dialiser tanpa register."},
+    {"type": "compare", "bg": "bangsal_rs", "char": "perawat_pria",
+     "bad": "Susun SPO dari nol, satu per satu.", "good": "Pakai format siap edit, tinggal sesuaikan.",
+     "bad_label": "✕ Cara lama", "good_label": "✓ Lebih cepat",
+     "vo": "Daripada menyusun SPO dari nol, pakai format yang tinggal kamu sesuaikan."},
+    {"type": "product", "image": "/tmp/produk.webp", "char": "kepala_ruangan", "badge": "PROMO",
+     "name": "Paket Dokumen Inti Unit Hemodialisis 2026", "price": "149.000", "normal_price": "1.699.000",
+     "bullets": ["33 SPO format RS", "6 instrumen supervisi", "4 Excel otomatis"],
+     "vo": "Paket Dokumen Inti Unit Hemodialisis berisi tiga puluh tiga SPO format rumah sakit, enam instrumen supervisi, dan empat Excel otomatis. Cuma seratus empat puluh sembilan ribu."},
+    {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "kepala_ruangan", "perawat_pria"],
+     "title": "Siapkan unit HD-mu dari sekarang", "sub": "Info & order lewat link di bio",
+     "pills": ["Link di bio", "Follow @naik_kelas_id"],
+     "vo": "Cek link di bio sekarang, dan follow naik kelas id untuk tips nakes tiap hari."}
+  ]
+}
