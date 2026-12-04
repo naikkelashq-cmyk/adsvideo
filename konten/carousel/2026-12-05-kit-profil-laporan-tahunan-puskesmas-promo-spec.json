@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA PUSKESMAS & TIM PROFIL", "title": "Profil & Laporan Tahunan <b>masih disusun manual?</b>", "sub": "Geser, ada cara biar akhir tahun lebih ringan."},
+  "pain": {"title": "Yang sering terjadi tiap akhir tahun", "items": ["Profil tahun lalu disalin, angka diganti satu-satu", "Puluhan tabel lampiran dihitung manual", "Grafik per desa dibuat mepet tenggat"]},
+  "product": {"name": "Kit Profil & Laporan Tahunan Puskesmas 2026", "tagline": "Satu kali input data, lengkap untuk Profil & Laporan Tahunan"},
+  "isi": {"title": "Isi paketnya", "items": ["Excel Master Data: 81 tabel lampiran", "Capaian 12 SPM + narasi otomatis 31 indikator", "10 grafik per desa + ceklis kelengkapan", "Excel Rekap Laporan Tahunan + 7 instrumen tim", "Contoh Profil jadi ±85 halaman (Word + PDF)"]},
+  "cta": {"title": "Mulai susun sebelum tenggat", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
