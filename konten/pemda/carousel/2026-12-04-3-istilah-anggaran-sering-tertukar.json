@@ -1,0 +1,36 @@
+{
+ "slug": "3-istilah-anggaran-sering-tertukar",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "putih-hijau",
+ "bad_label": "✕ Sering dikira",
+ "good_label": "✓ Sebenarnya",
+ "cover": {
+  "kicker": "Perencanaan & Anggaran",
+  "title": "3 Istilah Anggaran yang <span class='acc'>Sering Tertukar</span>",
+  "sub": "Beda istilah, beda cara kerjanya. Biar rapat anggaran nggak salah paham.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "RKA vs DPA",
+   "bad": "RKA dan DPA itu sama saja, cuma beda nama dokumen.",
+   "good": "RKA masih rencana yang diusulkan. DPA sudah disahkan dan jadi dasar pelaksanaan."
+  },
+  {
+   "title": "Pagu vs Realisasi",
+   "bad": "Pagu itu uang yang pasti harus habis dibelanjakan sampai akhir tahun.",
+   "good": "Pagu batas tertinggi belanja. Realisasi yang benar-benar terpakai sesuai kebutuhan."
+  },
+  {
+   "title": "Anggaran Kas vs DPA",
+   "bad": "Asal sudah ada di DPA, dana bisa dicairkan kapan saja dibutuhkan.",
+   "good": "Anggaran kas mengatur kapan dana tersedia. Susun sesuai jadwal kegiatan yang realistis."
+  }
+ ],
+ "close": {
+  "title": "Istilah mana yang <span class='acc'>paling sering tertukar</span> di kantormu?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan perencanaan dan keuangan."
+ }
+}

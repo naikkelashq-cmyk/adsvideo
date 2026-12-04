@@ -1,0 +1,89 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "kantor_keuangan",
+   "char": "bendahara_batik",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "STUDI KASUS BENDAHARA",
+   "title": "Honor sudah dibayar, <b>pajaknya lupa dipotong</b>",
+   "vo": "Honor narasumber sudah dibayar penuh. Eh, pajaknya lupa dipotong."
+  },
+  {
+   "type": "dialog",
+   "bg": "kantor_keuangan",
+   "left": {
+    "char": "verifikator",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "bendahara_batik",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Bu Rina, bukti potong pajaknya mana?"
+    },
+    {
+     "who": "right",
+     "text": "Waduh, honornya sudah saya bayar penuh."
+    }
+   ],
+   "vo": "Ini kisah fiktif Bu Rina. Saat SPJ dicek, bukti potong pajaknya tidak ada."
+  },
+  {
+   "type": "compare",
+   "bg": "kantor_keuangan",
+   "char": "bendahara_batik",
+   "bad_label": "Yang terjadi",
+   "good_label": "Seharusnya",
+   "bad": "Bayar dulu, pajak dipikir belakangan",
+   "good": "Hitung dan potong pajak saat membayar",
+   "vo": "Kesalahannya, bayar dulu, pajak dipikir belakangan. Harusnya, pajak dihitung dan dipotong saat membayar."
+  },
+  {
+   "type": "checklist",
+   "bg": "kantor_keuangan",
+   "title": "Sebelum bayar, cek dulu",
+   "items": [
+    "Jenis belanjanya kena pajak?",
+    "Data pajak penerima lengkap?",
+    "Potongan sudah dihitung?",
+    "Jadwal setor & lapor dicatat?"
+   ],
+   "vo": "Sebelum membayar, cek jenis belanjanya, data pajak penerima, hitungan potongannya, lalu catat jadwal setor dan lapornya.",
+   "char": "verifikator"
+  },
+  {
+   "type": "doc",
+   "bg": "kantor_keuangan",
+   "char": "bendahara_batik",
+   "doc_title": "SPJ HONOR NARASUMBER",
+   "rows": [
+    "Daftar penerima",
+    "Kuitansi",
+    "Bukti potong pajak",
+    "Bukti setor pajak"
+   ],
+   "stamp": "LOLOS ✓",
+   "good": true,
+   "caption": "Pajak beres, SPJ tenang.",
+   "vo": "Simpan bukti potong dan bukti setor bareng SPJ. Pemeriksaan jadi jauh lebih tenang."
+  },
+  {
+   "type": "cta",
+   "bg": "kantor_dinas_luar",
+   "chars": [
+    "verifikator",
+    "bendahara_batik",
+    "bendahara"
+   ],
+   "title": "Simpan sebelum bayar honor berikutnya",
+   "sub": "Tips keuangan daerah tiap hari",
+   "vo": "Simpan video ini sebelum bayar honor berikutnya, dan follow untuk tips keuangan daerah tiap hari."
+  }
+ ]
+}

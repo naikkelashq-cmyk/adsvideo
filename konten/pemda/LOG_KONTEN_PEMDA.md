@@ -8,3 +8,5 @@
 | 2026-12-02 | 19:30 | reels-slideshow | biru-toska | urutan langkah 1-2-3 | 4-langkah-rapikan-berkas-perjalanan-dinas | Rapikan berkas perjalanan dinas setelah pulang (ASN yang sering dinas) | Yes And — Lightbox Music |
 | 2026-12-03 | 12:00 | carousel | gelap-kontras | tanda bahaya vs langkah aman | 3-tanda-aset-kantor-berantakan | Tanda aset kantor mulai berantakan: label, perpindahan, barang rusak (pengurus barang/BMD) | - |
 | 2026-12-03 | 19:30 | reels-biasa VO | navy-emas (kartu BAST, stempel) | tanya-jawab | cek-dulu-baru-tanda-tangan-bast | Boleh nggak tanda tangan berita acara serah terima sebelum barang dicek (kontrak & serah terima) | - (Repliz IG audio 400 Authorization Error) |
+| 2026-12-04 | 12:00 | carousel | putih-hijau | istilah yang sering tertukar | 3-istilah-anggaran-sering-tertukar | RKA vs DPA, pagu vs realisasi, anggaran kas vs DPA (perencanaan & anggaran) | - |
+| 2026-12-04 | 19:30 | reels-karakter VO | bendahara_batik @ kantor_keuangan | studi kasus fiktif | pajak-honor-lupa-dipotong | Bendahara fiktif bayar honor narasumber tapi lupa potong pajak (pajak bendahara) | - (Repliz IG audio 400 Authorization Error) |
