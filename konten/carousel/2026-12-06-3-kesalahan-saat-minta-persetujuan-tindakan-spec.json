@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-minta-persetujuan-tindakan",
+ "cover": {
+  "kicker": "Komunikasi & Etika",
+  "title": "3 Kesalahan Saat Minta <span class='acc'>Persetujuan Tindakan</span>",
+  "sub": "Tanda tangan ada, tapi pasien benar-benar paham?",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Formulir langsung disodorkan",
+   "bad": "Pasien diminta tanda tangan dulu, padahal belum paham tindakan apa yang akan dilakukan.",
+   "good": "Jelaskan dulu dengan bahasa sederhana: tindakannya apa, tujuannya, dan apa yang akan dirasakan."
+  },
+  {
+   "title": "Tidak ada waktu untuk bertanya",
+   "bad": "Penjelasan cepat sambil berdiri, pasien sungkan bertanya dan keluarga makin bingung.",
+   "good": "Beri jeda, tanya “Ada yang ingin ditanyakan?”, lalu minta pasien menjelaskan ulang."
+  },
+  {
+   "title": "Penjelasan tidak dicatat",
+   "bad": "Sudah dijelaskan panjang, tapi tak ada catatan apa yang disampaikan dan siapa yang hadir.",
+   "good": "Catat poin penjelasan, siapa yang hadir, dan pertanyaan pasien sesuai formulir RS."
+  }
+ ],
+ "close": {
+  "title": "Kesalahan mana yang paling sering <span class='acc'>kamu temui?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim ruanganmu."
+ },
+ "bad_label": "✕ Yang sering terjadi",
+ "good_label": "✓ Lebih aman"
+}

@@ -1,0 +1,24 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "puskesmas_luar", "char": "bidan", "mood": "sad", "papers": false,
+   "kicker": "PENYULUHAN POSYANDU", "title": "Sudah bicara panjang, <b>ibu-ibu sibuk sendiri?</b>",
+   "vo": "Sudah bicara panjang waktu penyuluhan, tapi ibu-ibu malah sibuk sendiri?"},
+  {"type": "compare", "bg": "puskesmas_luar", "char": "bidan",
+   "bad": "Banyak materi sekaligus dalam satu pertemuan", "good": "Satu pesan utama, diulang di awal dan di akhir",
+   "bad_label": "✕ Biasanya", "good_label": "✓ Lebih didengar",
+   "vo": "Pertama, jangan jejalkan banyak materi. Pilih satu pesan utama, ulangi di awal dan di akhir."},
+  {"type": "point", "bg": "puskesmas_luar", "char": "perawat", "num": "02",
+   "title": "Tunjukkan, bukan ceramah", "text": "Pakai alat peraga atau contoh nyata yang bisa dilihat dan dipegang.",
+   "vo": "Kedua, tunjukkan, jangan cuma ceramah. Pakai alat peraga atau contoh nyata yang bisa dilihat."},
+  {"type": "point", "bg": "puskesmas_luar", "char": "bidan", "num": "03",
+   "title": "Ajak bertanya & mencoba", "text": "Minta ibu mencoba atau mengulang, lalu sepakati satu langkah di rumah.",
+   "vo": "Ketiga, ajak ibu bertanya dan mencoba sendiri. Tutup dengan satu langkah kecil yang bisa dilakukan di rumah."},
+  {"type": "checklist", "bg": "puskesmas_luar", "char": "kapus", "title": "Sebelum penyuluhan",
+   "items": ["Satu pesan utama", "Alat peraga siap", "Waktu tanya jawab", "Satu langkah di rumah"],
+   "vo": "Sebelum berangkat, cek lagi. Satu pesan, alat peraga, waktu tanya jawab, dan satu langkah di rumah."},
+  {"type": "cta", "bg": "puskesmas_luar", "chars": ["bidan", "kapus", "perawat"],
+   "title": "Simpan buat penyuluhan berikutnya", "sub": "Follow @naik_kelas_id untuk tips nakes",
+   "vo": "Simpan konten ini buat penyuluhan berikutnya, dan follow untuk tips nakes tiap hari."}
+ ]
+}
