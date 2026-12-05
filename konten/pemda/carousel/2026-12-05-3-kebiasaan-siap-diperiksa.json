@@ -1,0 +1,36 @@
+{
+ "slug": "3-kebiasaan-siap-diperiksa",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "biru-toska",
+ "bad_label": "✕ Sebelum",
+ "good_label": "✓ Sesudah",
+ "cover": {
+  "kicker": "Pemeriksaan & Tindak Lanjut",
+  "title": "3 Kebiasaan Biar Kantor <span class='acc'>Siap Diperiksa</span>",
+  "sub": "Bukan soal takut. Soal dokumen yang rapi sejak awal, jadi pemeriksaan berjalan lancar.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Bukti per kegiatan",
+   "bad": "Bukti dicari mendadak saat diminta, tersebar di laci, email, dan grup chat.",
+   "good": "Satu map per kegiatan: kontrak, BAST, SPJ, dan foto. Diminta, tinggal ambil."
+  },
+  {
+   "title": "Permintaan data",
+   "bad": "Data diminta, dijawab lisan dulu, dokumennya menyusul entah kapan.",
+   "good": "Catat tiap permintaan, kirim lengkap dengan tanda terima, simpan salinannya."
+  },
+  {
+   "title": "Tindak lanjut rekomendasi",
+   "bad": "Rekomendasi dibaca sekali, lalu lupa siapa yang harus menindaklanjuti.",
+   "good": "Buat tabel: rekomendasi, penanggung jawab, tenggat, dan bukti tindak lanjutnya."
+  }
+ ],
+ "close": {
+  "title": "Kebiasaan mana yang <span class='acc'>sudah jalan</span> di kantormu?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan keuangan dan pengadaan."
+ }
+}
