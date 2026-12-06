@@ -1,0 +1,95 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "TIM PROFIL PUSKESMAS",
+   "title": "Profil tahun lalu disalin, <b>angkanya diganti satu-satu</b>",
+   "vo": "Profil tahun lalu disalin, lalu angkanya diganti satu per satu. Lagi."
+  },
+  {
+   "type": "dialog",
+   "bg": "ruang_rapat",
+   "left": {
+    "char": "kapus",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "perawat",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Tabel lampirannya sudah sama dengan laporan tahunan?"
+    },
+    {
+     "who": "right",
+     "text": "Belum, Bu. Masih dihitung ulang."
+    }
+   ],
+   "vo": "Tabel lampirannya sudah sama dengan laporan tahunan? Belum, masih dihitung ulang."
+  },
+  {
+   "type": "point",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "num": "01",
+   "title": "Isi master data sekali",
+   "text": "Excel master data 83 tabel, rumusnya otomatis.",
+   "vo": "Pertama, isi master data sekali saja. Delapan puluh tiga tabel ikut terisi."
+  },
+  {
+   "type": "point",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "num": "02",
+   "title": "Grafik per desa otomatis",
+   "text": "Capaian 12 SPM dan 10 grafik per desa keluar sendiri.",
+   "vo": "Kedua, capaian SPM dan grafik per desa keluar otomatis."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "num": "03",
+   "title": "Narasi ikut terisi",
+   "text": "Kalimat narasi 31 indikator menyesuaikan angka.",
+   "vo": "Ketiga, kalimat narasinya ikut menyesuaikan angka."
+  },
+  {
+   "type": "doc",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "doc_title": "PROFIL PUSKESMAS 2026",
+   "rows": [
+    "83 tabel lampiran",
+    "Grafik per desa",
+    "Laporan tahunan"
+   ],
+   "stamp": "SIAP ✓",
+   "good": true,
+   "caption": "Profil dan laporan tahunan dari data yang sama.",
+   "vo": "Hasilnya, profil dan laporan tahunan memakai data yang sama."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "bidan"
+   ],
+   "title": "Kit Profil & Laporan Tahunan Puskesmas 2026",
+   "sub": "Master data, grafik & narasi otomatis",
+   "vo": "Kit Profil dan Laporan Tahunan Puskesmas dua ribu dua puluh enam. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}

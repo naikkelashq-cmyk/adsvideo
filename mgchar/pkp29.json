@@ -1,0 +1,69 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "KEPALA PUSKESMAS",
+   "title": "Angka capaian <b>beda-beda</b> tiap PJ klaster",
+   "vo": "Angka capaian beda-beda tiap PJ klaster, padahal PKP harus segera disusun."
+  },
+  {
+   "type": "compare",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "bad_label": "SEBELUM",
+   "good_label": "SESUDAH",
+   "bad": "Data di register, aplikasi, dan grup WhatsApp. Angkanya beda saat disusun.",
+   "good": "Satu file per klaster. Rekap tahunan menarik angka yang sama.",
+   "vo": "Sebelumnya, data tercecer di register, aplikasi, dan grup WhatsApp. Sekarang satu file per klaster, angkanya sama."
+  },
+  {
+   "type": "checklist",
+   "bg": "nurse_station",
+   "char": "dokter",
+   "title": "Isi kitnya",
+   "items": [
+    "Kit per klaster K1–K5",
+    "Rekap triwulan + grafik otomatis",
+    "Excel PKP kategori kinerja",
+    "Analisis masalah skor USG",
+    "RTL untuk RUK"
+   ],
+   "vo": "Isinya kit per klaster, rekap triwulan otomatis, Excel PKP, analisis masalah skor USG, dan RTL untuk RUK."
+  },
+  {
+   "type": "doc",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "doc_title": "ANALISIS MASALAH PKP",
+   "rows": [
+    "Indikator merah terdaftar",
+    "Skor USG",
+    "RTL masuk RUK"
+   ],
+   "stamp": "SIAP ✓",
+   "good": true,
+   "caption": "Indikator merah langsung jadi rencana.",
+   "vo": "Indikator yang merah langsung masuk analisis masalah dan rencana tindak lanjut."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "dokter"
+   ],
+   "title": "Kit PKP Puskesmas 2026 per Klaster ILP",
+   "sub": "Kit K1–K5, rekap otomatis & Excel PKP",
+   "vo": "Kit PKP Puskesmas dua ribu dua puluh enam per klaster ILP. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}

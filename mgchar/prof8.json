@@ -1,0 +1,69 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "KEPALA PUSKESMAS",
+   "title": "Angka di profil dan laporan tahunan <b>tidak sama</b>",
+   "vo": "Angka di profil dan laporan tahunan ternyata tidak sama."
+  },
+  {
+   "type": "compare",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "bad_label": "SEBELUM",
+   "good_label": "SESUDAH",
+   "bad": "Puluhan tabel dihitung ulang, laporan tahunan disusun terpisah.",
+   "good": "Data diisi sekali di master, profil dan laporan tahunan ikut terisi.",
+   "vo": "Sebelumnya, puluhan tabel dihitung ulang dan laporan tahunan disusun terpisah. Sekarang data diisi sekali, dua laporan ikut terisi."
+  },
+  {
+   "type": "checklist",
+   "bg": "rekam_medis",
+   "char": "bidan",
+   "title": "Isi kitnya",
+   "items": [
+    "Excel master data 83 tabel",
+    "Capaian 12 SPM otomatis",
+    "10 grafik per desa",
+    "Narasi 31 indikator",
+    "Contoh profil & laporan jadi"
+   ],
+   "vo": "Isinya Excel master data, capaian SPM otomatis, grafik per desa, narasi indikator, dan contoh laporan jadi."
+  },
+  {
+   "type": "doc",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "doc_title": "LAPORAN TAHUNAN 2026",
+   "rows": [
+    "Angka sama dengan profil",
+    "Grafik per desa",
+    "Narasi indikator"
+   ],
+   "stamp": "SIAP ✓",
+   "good": true,
+   "caption": "Ditanya Dinkes, angkanya konsisten.",
+   "vo": "Ditanya Dinkes, angkanya konsisten."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "bidan"
+   ],
+   "title": "Kit Profil & Laporan Tahunan Puskesmas 2026",
+   "sub": "Master data, grafik & narasi otomatis",
+   "vo": "Kit Profil dan Laporan Tahunan Puskesmas dua ribu dua puluh enam. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}

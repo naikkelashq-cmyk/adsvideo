@@ -1,0 +1,95 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "nurse_station",
+   "char": "dokter_wanita",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "PJ KLASTER PUSKESMAS",
+   "title": "Dinkes minta <b>capaian lima klaster</b> sebelum tenggat",
+   "vo": "Dinkes minta capaian lima klaster sebelum tenggat. Datanya masih di mana-mana."
+  },
+  {
+   "type": "dialog",
+   "bg": "ruang_rapat",
+   "left": {
+    "char": "kapus",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "bidan",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Klaster tiga sudah setor angka?"
+    },
+    {
+     "who": "right",
+     "text": "Masih di aplikasi, belum direkap, Bu."
+    }
+   ],
+   "vo": "Klaster tiga sudah setor angka? Aduh, masih di aplikasi, belum direkap."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "dokter_wanita",
+   "num": "01",
+   "title": "Tiap PJ isi sendiri",
+   "text": "Kit per klaster K1–K5: capaian bulanan Januari–Desember diisi masing-masing PJ.",
+   "vo": "Pertama, tiap PJ klaster mengisi capaian bulanannya sendiri."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "dokter_wanita",
+   "num": "02",
+   "title": "Rekap triwulan otomatis",
+   "text": "Rekap triwulan dan grafik keluar sendiri dari isian bulanan.",
+   "vo": "Kedua, rekap triwulan dan grafiknya keluar otomatis."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "num": "03",
+   "title": "Kategori kinerja langsung terlihat",
+   "text": "Excel PKP menghitung kategori kinerja dan matriks posisi Puskesmas.",
+   "vo": "Ketiga, kategori kinerja dan posisi Puskesmas langsung terlihat."
+  },
+  {
+   "type": "doc",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "doc_title": "REKAP PKP 5 KLASTER",
+   "rows": [
+    "Klaster 1–5 terisi",
+    "Grafik triwulan",
+    "Kategori kinerja"
+   ],
+   "stamp": "SIAP ✓",
+   "good": true,
+   "caption": "Satu file untuk paparan ke Dinkes.",
+   "vo": "Hasilnya, satu file siap dibawa saat paparan ke Dinkes."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "dokter"
+   ],
+   "title": "Kit PKP Puskesmas 2026 per Klaster ILP",
+   "sub": "Kit K1–K5, rekap otomatis & Excel PKP",
+   "vo": "Kit PKP Puskesmas dua ribu dua puluh enam per klaster ILP. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}
