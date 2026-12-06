@@ -1,0 +1,93 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "loket_pemda",
+   "char": "pejabat_pengadaan",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "BELANJA LEWAT E-KATALOG",
+   "title": "Tahan dulu, <b>jangan langsung klik pesan!</b>",
+   "vo": "Mau belanja lewat e-katalog? Tahan dulu, jangan langsung klik pesan."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "pejabat_pengadaan",
+   "num": "01",
+   "title": "Kunci kebutuhannya",
+   "text": "Jumlah dan spesifikasi harus sesuai anggaran di DPA.",
+   "vo": "Pertama, kunci kebutuhannya. Jumlah dan spesifikasi harus sesuai anggaran di DPA."
+  },
+  {
+   "type": "point",
+   "bg": "loket_pemda",
+   "char": "ppk",
+   "num": "02",
+   "title": "Bandingkan penyedia",
+   "text": "Cek harga, ongkos kirim, waktu kirim, dan garansi.",
+   "vo": "Kedua, bandingkan beberapa penyedia. Cek harga, ongkos kirim, waktu kirim, dan garansinya."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "pejabat_pengadaan",
+   "num": "03",
+   "title": "Simpan jejaknya",
+   "text": "Simpan tangkapan layar perbandingan dan catat alasan memilih.",
+   "vo": "Ketiga, simpan jejaknya. Tangkapan layar perbandingan dan alasan memilih penyedia itu."
+  },
+  {
+   "type": "dialog",
+   "bg": "ruang_rapat",
+   "left": {
+    "char": "ppk",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "pejabat_pengadaan",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Kenapa pilih penyedia yang ini?"
+    },
+    {
+     "who": "right",
+     "text": "Ini perbandingannya, Pak. Paling sesuai kebutuhan."
+    }
+   ],
+   "vo": "Jadi waktu ditanya kenapa pilih penyedia itu, kamu tinggal tunjukkan perbandingannya."
+  },
+  {
+   "type": "doc",
+   "bg": "ruang_rapat",
+   "char": "ppk",
+   "doc_title": "PAKET E-KATALOG",
+   "rows": [
+    "Spesifikasi sesuai DPA",
+    "Perbandingan penyedia",
+    "Alasan pemilihan",
+    "Bukti pesanan"
+   ],
+   "stamp": "LOLOS ✓",
+   "good": true,
+   "caption": "Rapi dari awal, tenang saat dicek.",
+   "vo": "Rapi dari awal, tenang saat dicek."
+  },
+  {
+   "type": "cta",
+   "bg": "kantor_dinas_luar",
+   "chars": [
+    "pejabat_pengadaan",
+    "ppk",
+    "pptk"
+   ],
+   "title": "Simpan sebelum belanja di e-katalog",
+   "sub": "Tips pengadaan & keuangan daerah tiap hari",
+   "vo": "Simpan konten ini sebelum belanja, dan follow untuk tips pengadaan tiap hari."
+  }
+ ]
+}

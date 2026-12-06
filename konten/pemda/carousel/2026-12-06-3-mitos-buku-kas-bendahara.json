@@ -1,0 +1,36 @@
+{
+ "slug": "3-mitos-buku-kas-bendahara",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "navy-emas",
+ "bad_label": "✕ Mitos",
+ "good_label": "✓ Fakta",
+ "cover": {
+  "kicker": "Penatausahaan Bendahara",
+  "title": "3 Mitos Soal <span class='acc'>Buku Kas</span> yang Bikin Bendahara Pusing",
+  "sub": "Kedengarannya praktis, tapi ujung-ujungnya saldo nggak cocok dan SPJ tersendat.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Dicatat akhir bulan saja”",
+   "bad": "Transaksi ditumpuk, baru dicatat ke buku kas umum saat mau tutup bulan.",
+   "good": "Catat di hari yang sama. Ingatan masih segar, bukti masih di tangan, saldo selalu jelas."
+  },
+  {
+   "title": "“Saldo di aplikasi pasti benar”",
+   "bad": "Angka di aplikasi sudah cocok, jadi uang tunai dan rekening tidak perlu dicek.",
+   "good": "Cocokkan rutin dengan uang tunai di brankas dan rekening koran. Selisih kecil cepat ketemu."
+  },
+  {
+   "title": "“Kuitansi bisa menyusul”",
+   "bad": "Bayar dulu, kuitansi dan nota dilengkapi belakangan kalau sempat.",
+   "good": "Bukti lengkap dan ditandatangani saat transaksi. Langsung simpan per kegiatan."
+  }
+ ],
+ "close": {
+  "title": "Mitos mana yang <span class='acc'>paling sering</span> kamu temui?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan bendahara di kantormu."
+ }
+}
