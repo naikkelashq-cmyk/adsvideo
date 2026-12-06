@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-menilai-nyeri-pasien",
+ "cover": {
+  "kicker": "Asuhan Keperawatan",
+  "title": "3 Kesalahan Saat <span class='acc'>Menilai Nyeri Pasien</span>",
+  "sub": "Pasien bilang “lumayan”… lalu yang dicatat apa?",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Nyeri cuma ditanya sekilas",
+   "bad": "Cukup tanya “Masih sakit?”, jawaban “lumayan” langsung dicatat tanpa ukuran jelas.",
+   "good": "Pakai skala nyeri sesuai usia & kondisi pasien, tanya juga lokasi, rasa, dan kapan muncul."
+  },
+  {
+   "title": "Lupa menilai ulang",
+   "bad": "Obat atau tindakan sudah diberikan, tapi nyerinya tidak dicek lagi setelahnya.",
+   "good": "Nilai ulang sesuai waktu di SPO ruangan, bandingkan skornya, lapor bila belum membaik."
+  },
+  {
+   "title": "Pasien diam dianggap tak nyeri",
+   "bad": "Pasien lansia, mengantuk, atau sulit bicara dianggap tidak nyeri karena tidak mengeluh.",
+   "good": "Amati wajah, gerakan, dan suaranya; pakai skala observasi yang berlaku di RS."
+  }
+ ],
+ "close": {
+  "title": "Skala nyeri apa yang dipakai <span class='acc'>di ruanganmu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim jagamu."
+ },
+ "bad_label": "⚠ Kebiasaan keliru",
+ "good_label": "✓ Coba ini"
+}

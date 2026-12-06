@@ -1,0 +1,28 @@
+{
+  "brand": "nkhq",
+  "scenes": [
+    {"type": "hook", "bg": "farmasi", "char": "apoteker", "mood": "sad", "papers": true,
+     "kicker": "APOTEKER & KEPALA FARMASI", "title": "Stock opname akhir tahun, <b>angkanya nggak pernah cocok?</b>",
+     "vo": "Apoteker, stock opname akhir tahun di farmasimu angkanya nggak pernah cocok?"},
+    {"type": "dialog", "bg": "farmasi",
+     "left": {"char": "perawat", "mood": "happy"}, "right": {"char": "apoteker", "mood": "sad"},
+     "lines": [{"who": "left", "text": "Di kartu stok ada sepuluh, kok di rak tinggal tujuh?"},
+               {"who": "right", "text": "Waduh… belum dihitung ulang."}],
+     "vo": "Di kartu stok ada sepuluh, di rak tinggal tujuh. Selisihnya baru ketahuan saat diperiksa."},
+    {"type": "checklist", "bg": "farmasi", "char": "apoteker", "mood": "sad", "title": "Yang sering bikin repot",
+     "items": ["Hitung pakai kartu stok", "Obat kedaluwarsa masih di rak", "LPLPO pakai sisa buku"],
+     "vo": "Yang sering bikin repot: hitung pakai kartu stok, obat kedaluwarsa masih di rak, dan laporan Desember pakai sisa buku."},
+    {"type": "doc", "bg": "farmasi", "char": "apoteker", "doc_title": "BA STOCK OPNAME · 31 DES",
+     "rows": ["Kartu hitung fisik", "Investigasi selisih", "Daftar ED & rusak", "Nilai persediaan"],
+     "stamp": "SIAP ✓", "good": true, "caption": "Selisih jelas, laporan tepat waktu.",
+     "vo": "Bayangkan semua selisih terjelaskan, dan berita acara beres tepat waktu."},
+    {"type": "product", "image": "/tmp/produk.webp", "char": "apoteker", "badge": "PROMO",
+     "name": "Kit Stock Opname Obat-BMHP 2026", "price": "149.000", "normal_price": "1.699.000",
+     "bullets": ["4 Excel otomatis", "16 SOP + 13 formulir", "Pantau ED & LPLPO Desember"],
+     "vo": "Kit Stock Opname dan Laporan Akhir Tahun Obat BMHP berisi empat Excel otomatis, enam belas SOP, dan tiga belas formulir siap cetak. Cuma seratus empat puluh sembilan ribu."},
+    {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "apoteker", "dokter_wanita"],
+     "title": "Siapkan stock opname dari sekarang", "sub": "Info & order lewat link di bio",
+     "pills": ["Link di bio", "Follow @naik_kelas_id"],
+     "vo": "Cek link di bio sekarang, dan follow naik kelas id untuk tips nakes tiap hari."}
+  ]
+}
