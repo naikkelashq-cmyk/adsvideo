@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA INSTALASI RADIOLOGI", "title": "Dokumen proteksi radiasi <b>siap ditunjukkan</b> saat inspeksi?", "sub": "Geser, ada yang bisa bikin kerjamu lebih ringan."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Jadwal izin alat & uji kesesuaian tercecer", "Laporan TLD tak pernah direkap per pekerja", "Program proteksi radiasi belum disusun"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Instalasi Radiologi 2026", "tagline": "Dokumen lengkap, siap edit untuk instalasi radiologi"},
+  "isi": {"title": "Isi paketnya", "items": ["SK kebijakan, struktur & penunjukan PPR", "Program Proteksi & Keselamatan Radiasi siap isi", "27 SPO terperinci + 10 formulir", "5 Excel otomatis: izin, uji, dosis, DRL", "Checklist kesiapan inspeksi & telusur 12 area"]},
+  "cta": {"title": "Rapikan sebelum inspeksi berikutnya", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
