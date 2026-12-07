@@ -1,0 +1,25 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {"type": "hook", "bg": "kantor_dinas_luar", "char": "staf_perencanaan", "mood": "sad", "papers": true,
+   "kicker": "STAF PERENCANAAN", "title": "Usulan kegiatan <b>dicoret saat dibahas?</b>",
+   "vo": "Usulan kegiatanmu dicoret waktu dibahas? Bisa jadi ada empat hal yang kelewat."},
+  {"type": "dialog", "bg": "ruang_rapat",
+   "left": {"char": "kepala_dinas", "mood": "happy"}, "right": {"char": "staf_perencanaan", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Harga ini dapat dari mana?"}, {"who": "right", "text": "Perkiraan saja, Pak…"}],
+   "vo": "Waktu ditanya harganya dapat dari mana, jawabannya cuma perkiraan."},
+  {"type": "checklist", "bg": "kantor_keuangan", "char": "staf_perencanaan", "title": "Cek sebelum usulan dikunci",
+   "items": ["Output kegiatan terukur", "Rincian belanja ada dasarnya", "Jadwal belanja realistis", "Tidak dobel kegiatan lain"],
+   "vo": "Jadi sebelum dikunci, cek ini. Outputnya terukur, rincian belanjanya ada dasar harga, jadwalnya realistis, dan tidak dobel dengan kegiatan lain."},
+  {"type": "compare", "bg": "kantor_keuangan", "char": "staf_perencanaan", "bad_label": "Asal isi", "good_label": "Realistis",
+   "bad": "Semua belanja ditumpuk di akhir tahun", "good": "Disebar sesuai kapan benar-benar dibutuhkan",
+   "vo": "Contohnya jadwal belanja. Jangan ditumpuk di akhir tahun. Sebar sesuai kapan barangnya benar-benar dibutuhkan."},
+  {"type": "doc", "bg": "ruang_rapat", "char": "staf_perencanaan", "doc_title": "USULAN KEGIATAN",
+   "rows": ["Output terukur", "Dasar harga", "Jadwal per bulan", "Cek tidak dobel"],
+   "stamp": "LOLOS ✓", "good": true, "caption": "Siap dibahas, minim revisi.",
+   "vo": "Hasilnya, usulanmu siap dibahas dan minim revisi."},
+  {"type": "cta", "bg": "kantor_dinas_luar", "chars": ["pptk", "staf_perencanaan", "kepala_dinas"],
+   "title": "Simpan buat cek sebelum usulan dikunci", "sub": "Tips perencanaan & keuangan daerah tiap hari",
+   "vo": "Simpan konten ini buat cek sebelum usulan dikunci, dan follow untuk tips keuangan daerah tiap hari."}
+ ]
+}

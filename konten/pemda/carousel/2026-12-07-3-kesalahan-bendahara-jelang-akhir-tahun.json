@@ -1,0 +1,36 @@
+{
+ "slug": "3-kesalahan-bendahara-jelang-akhir-tahun",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "krem-bata",
+ "bad_label": "✕ Kesalahan",
+ "good_label": "✓ Lakukan ini",
+ "cover": {
+  "kicker": "Bendahara SKPD · Desember",
+  "title": "3 Kesalahan Bendahara di <span class='acc'>Minggu Terakhir</span> Tahun Anggaran",
+  "sub": "Desember selalu padat. Hindari tiga hal ini biar tutup tahun nggak jadi lembur panjang.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“SPJ dikumpulkan sekaligus”",
+   "bad": "SPJ ditahan dulu, rencananya diajukan barengan di minggu terakhir Desember.",
+   "good": "Cicil tiap minggu. Buat daftar kegiatan yang belum ber-SPJ dan coret satu per satu."
+  },
+  {
+   "title": "“Jadwal tutup kas, nanti saja”",
+   "bad": "Edaran jadwal akhir tahun dari BPKAD belum dibaca, baru dicari saat mepet.",
+   "good": "Baca edaran sejak awal Desember. Tandai tiap batas waktu di kalender meja."
+  },
+  {
+   "title": "“Tagihan penyedia menyusul”",
+   "bad": "Pekerjaan selesai akhir Desember, berkas tagihan baru dikejar setelah libur.",
+   "good": "Ingatkan PPTK dan penyedia lebih awal. Berkas tagihan disiapkan sebelum batas waktu."
+  }
+ ],
+ "close": {
+  "title": "Desember ini kamu <span class='acc'>lagi kejar</span> yang mana?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan bendahara di kantormu."
+ }
+}
