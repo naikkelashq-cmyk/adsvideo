@@ -1,0 +1,75 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "SEBELUM PAPARAN PKP",
+   "title": "<b>5 cek</b> sebelum paparan PKP ke Dinkes",
+   "vo": "Lima cek sebelum paparan PKP ke Dinkes. Nomor tiga paling sering kelewat."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "dokter_wanita",
+   "num": "01",
+   "title": "Capaian 5 klaster lengkap",
+   "text": "Klaster 1–5 terisi Januari–Desember, tidak ada bulan kosong.",
+   "vo": "Satu, capaian lima klaster sudah terisi sampai Desember."
+  },
+  {
+   "type": "point",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "num": "02",
+   "title": "Angkanya sama di semua file",
+   "text": "Rekap triwulan dan Excel PKP menarik angka dari sumber yang sama.",
+   "vo": "Dua, angka di rekap dan di Excel PKP sama persis."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "num": "03",
+   "title": "Indikator merah ada analisisnya",
+   "text": "Tiap indikator merah punya analisis masalah skor USG.",
+   "vo": "Tiga, tiap indikator merah sudah ada analisis masalahnya."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "bidan",
+   "num": "04",
+   "title": "RTL sudah masuk RUK",
+   "text": "Rencana tindak lanjut dibawa ke RUK tahun depan.",
+   "vo": "Empat, rencana tindak lanjut sudah masuk RUK."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "dokter",
+   "num": "05",
+   "title": "Slide paparan siap",
+   "text": "Kategori kinerja dan posisi Puskesmas tampil di slide paparan tiap klaster.",
+   "vo": "Lima, slide paparan dengan kategori kinerja sudah siap."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "dokter"
+   ],
+   "title": "Kit PKP Puskesmas 2026 per Klaster ILP",
+   "sub": "Kit K1–K5, Excel PKP & slide paparan",
+   "vo": "Semuanya ada di Kit PKP Puskesmas dua ribu dua puluh enam per klaster ILP. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}

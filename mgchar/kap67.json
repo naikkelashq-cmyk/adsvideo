@@ -1,0 +1,75 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "puskesmas_luar",
+   "char": "kapus",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "KEPALA PUSKESMAS",
+   "title": "<b>5 cek</b> sebelum lokmin pertama Januari",
+   "vo": "Lima cek sebelum lokmin pertama bulan Januari. Biar rapatnya tidak mulai dari nol."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "kapus",
+   "num": "01",
+   "title": "Jadwal setahun sudah dipetakan",
+   "text": "Kalender kerja 12 bulan: kapan lokmin, supervisi, dan laporan triwulan.",
+   "vo": "Satu, jadwal kerja setahun sudah dipetakan."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "dokter",
+   "num": "02",
+   "title": "Alur lokmin jelas",
+   "text": "SOP lokmin bulanan: siapa memimpin, siapa melapor, apa yang dibahas.",
+   "vo": "Dua, alur lokmin bulanan sudah jelas."
+  },
+  {
+   "type": "point",
+   "bg": "rekam_medis",
+   "char": "perawat",
+   "num": "03",
+   "title": "Notulen satu format",
+   "text": "Template notulen dipakai semua klaster.",
+   "vo": "Tiga, notulen semua klaster pakai satu format."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "bidan",
+   "num": "04",
+   "title": "RTL ada PJ & tenggat",
+   "text": "Format RTL yang bisa dipantau: penanggung jawab dan tenggat tertulis.",
+   "vo": "Empat, tiap RTL punya penanggung jawab dan tenggat."
+  },
+  {
+   "type": "point",
+   "bg": "puskesmas_luar",
+   "char": "perawat",
+   "num": "05",
+   "title": "Supervisi Pustu terjadwal",
+   "text": "Instrumen supervisi klaster dan Pustu siap dipakai.",
+   "vo": "Lima, supervisi klaster dan Pustu sudah terjadwal."
+  },
+  {
+   "type": "cta",
+   "bg": "puskesmas_luar",
+   "chars": [
+    "perawat",
+    "kapus",
+    "dokter"
+   ],
+   "title": "Paket Dokumen Inti Kepala Puskesmas ILP",
+   "sub": "Kalender kerja 12 bulan, SOP lokmin & RTL",
+   "vo": "Paket Dokumen Inti Kepala Puskesmas ILP. Detail paketnya ada di tombol bawah.",
+   "pills": [
+    "Lihat detail di bawah"
+   ]
+  }
+ ]
+}
