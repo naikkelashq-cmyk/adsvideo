@@ -1,0 +1,36 @@
+{
+ "slug": "3-tanda-pajak-bendahara-bermasalah",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "gelap-kontras",
+ "bad_label": "⚠ Tanda bahaya",
+ "good_label": "✓ Langkah aman",
+ "cover": {
+  "kicker": "Bendahara SKPD · Pajak",
+  "title": "3 Tanda <span class='acc'>Urusan Pajak</span> Bendahara Mulai Bermasalah",
+  "sub": "Biasanya kelihatan sepele. Kenali lebih awal sebelum jadi catatan pemeriksaan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Setornya nanti saja”",
+   "bad": "Pajak sudah dipotong saat bayar, tapi setorannya ditunda sampai berkas lain beres.",
+   "good": "Setor sesuai jadwal. Simpan kode billing dan bukti setor bersama berkas SPJ-nya."
+  },
+  {
+   "title": "“Identitas penerima menyusul”",
+   "bad": "Data pajak penerima honor tidak dicatat, baru dicari saat bukti potong mau dibuat.",
+   "good": "Minta data identitas pajak sebelum pembayaran. Cocokkan nama dan nomornya."
+  },
+  {
+   "title": "“Buku pajak ≠ bukti setor”",
+   "bad": "Total potongan di buku pembantu pajak beda dengan jumlah yang benar-benar disetor.",
+   "good": "Cocokkan buku pajak dengan bukti setor tiap pekan. Telusuri selisih saat itu juga."
+  }
+ ],
+ "close": {
+  "title": "Mana yang <span class='acc'>paling sering</span> kamu temui?",
+  "sub": "Tulis nomornya di komentar. Simpan & bagikan ke rekan bendahara di kantormu."
+ }
+}
