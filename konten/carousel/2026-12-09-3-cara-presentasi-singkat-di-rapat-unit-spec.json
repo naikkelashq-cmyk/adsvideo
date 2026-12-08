@@ -1,0 +1,32 @@
+{
+ "slug": "3-cara-presentasi-singkat-di-rapat-unit",
+ "cover": {
+  "kicker": "Motivasi Naik Kelas",
+  "title": "3 Cara Presentasi Singkat di Rapat Unit <span class='acc'>Tanpa Grogi</span>",
+  "sub": "Usulanmu layak didengar. Siapkan cara menyampaikannya.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Materi kebanyakan",
+   "bad": "Semua data dimasukkan, slide penuh, waktu habis sebelum poin pentingnya tersampaikan.",
+   "good": "Pilih satu pesan utama, dukung dengan dua atau tiga data, sisanya jadi cadangan."
+  },
+  {
+   "title": "Latihan cuma di kepala",
+   "bad": "Merasa sudah hafal, tapi di depan rapat kalimat pembukanya mendadak hilang.",
+   "good": "Latih bersuara 2–3 kali, sampai kalimat pembuka dan penutup terasa lancar."
+  },
+  {
+   "title": "Selesai tanpa permintaan",
+   "bad": "Peserta mengangguk, rapat lanjut, tapi tidak ada keputusan atau tindak lanjut.",
+   "good": "Tutup dengan satu permintaan jelas: keputusan, dukungan, atau siapa yang menindaklanjuti."
+  }
+ ],
+ "close": {
+  "title": "Bagian mana yang paling bikin kamu <span class='acc'>grogi?</span>",
+  "sub": "Tulis di komentar. Simpan carousel ini sebelum rapat berikutnya."
+ },
+ "bad_label": "✕ Bikin grogi",
+ "good_label": "✓ Lebih siap"
+}
