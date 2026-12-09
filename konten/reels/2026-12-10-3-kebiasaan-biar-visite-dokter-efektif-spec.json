@@ -1,0 +1,26 @@
+{
+  "brand": "nkhq",
+  "scenes": [
+    {"type": "hook", "bg": "nurse_station", "char": "perawat", "mood": "sad", "papers": true,
+     "kicker": "PERAWAT RUANGAN", "title": "Visite dokter cuma sebentar, <b>instruksinya ada yang kelewat?</b>",
+     "vo": "Visite dokter cuma sebentar, tapi instruksinya malah ada yang kelewat?"},
+    {"type": "point", "bg": "nurse_station", "char": "perawat", "num": "01", "title": "Siapkan data terbaru",
+     "text": "Tanda vital, hasil lab, dan keluhan pasien sudah di tangan sebelum dokter datang.",
+     "vo": "Pertama, siapkan data terbaru sebelum dokter datang. Tanda vital, hasil lab, dan keluhan pasien."},
+    {"type": "point", "bg": "bangsal_rs", "char": "dokter_wanita", "num": "02", "title": "Catat lalu baca ulang",
+     "text": "Tulis instruksi saat itu juga, lalu baca ulang supaya dokter mengonfirmasi.",
+     "vo": "Kedua, catat instruksi saat itu juga, lalu baca ulang supaya dokter bisa mengonfirmasi."},
+    {"type": "point", "bg": "bangsal_rs", "char": "perawat", "num": "03", "title": "Bawa pertanyaan keluarga",
+     "text": "Kumpulkan pertanyaan pasien dan keluarga, sampaikan saat visite.",
+     "vo": "Ketiga, kumpulkan pertanyaan pasien dan keluarga, lalu sampaikan saat visite."},
+    {"type": "compare", "bg": "nurse_station", "char": "perawat",
+     "bad": "Ikut visite tanpa catatan, instruksi cuma diingat-ingat.",
+     "good": "Data siap, instruksi dicatat dan dibaca ulang.",
+     "bad_label": "✕ Asal ikut", "good_label": "✓ Siap visite",
+     "vo": "Bedanya terasa. Tanpa persiapan, instruksi cuma diingat-ingat. Dengan persiapan, semuanya tercatat jelas."},
+    {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "dokter_wanita", "kepala_ruangan"],
+     "title": "Visite singkat, hasilnya jelas", "sub": "Simpan & bagikan ke rekan satu shift",
+     "pills": ["Simpan video ini", "Follow @naik_kelas_id"],
+     "vo": "Simpan video ini, bagikan ke rekan satu shift, dan follow naik kelas id untuk tips nakes lainnya."}
+  ]
+}

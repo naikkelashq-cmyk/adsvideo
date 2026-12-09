@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "MANAJEMEN SDM RS & PUSKESMAS", "title": "Usulan tambah tenaga <b>ditolak lagi</b> karena hitungannya lemah?", "sub": "Geser, ada cara bikin usulanmu lebih kuat."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Hitung beban kerja masih kira-kira", "Data waktu kerja per tugas belum dicatat", "Laporan usulan formasi disusun mendadak"]},
+  "product": {"name": "Paket Dokumen Inti Perencanaan Kebutuhan SDM Kesehatan (ABK Kes) 2026", "tagline": "Hitung kebutuhan tenaga yang terukur & siap diusulkan"},
+  "isi": {"title": "Isi paketnya", "items": ["Pedoman & draft SK perencanaan SDMK", "Metode ABK Kes + pembanding Douglas/Gillies", "22 SPO & instrumen verifikasi", "Formulir pengamatan waktu & telusur akreditasi", "Contoh laporan & usulan formasi terisi + 5 Excel otomatis"]},
+  "cta": {"title": "Siapkan sebelum usulan formasi berikutnya", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
