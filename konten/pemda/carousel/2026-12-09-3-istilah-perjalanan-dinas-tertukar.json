@@ -1,0 +1,36 @@
+{
+ "slug": "3-istilah-perjalanan-dinas-tertukar",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "putih-hijau",
+ "bad_label": "✕ Sering dikira",
+ "good_label": "✓ Sebenarnya",
+ "cover": {
+  "kicker": "ASN · Perjalanan Dinas",
+  "title": "3 Istilah <span class='acc'>Perjalanan Dinas</span> yang Sering Tertukar",
+  "sub": "Kelihatannya sama, padahal beda fungsi. Salah paham di sini bikin berkas bolak-balik.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Surat tugas = SPD”",
+   "bad": "Cukup pegang surat tugas, SPD dianggap formalitas yang bisa diurus belakangan.",
+   "good": "Surat tugas = perintah tugasnya. SPD = dokumen perjalanannya, disahkan di tujuan."
+  },
+  {
+   "title": "“Lumsum = riil”",
+   "bad": "Semua komponen biaya dianggap sama, jadi struk dan tiket tidak perlu disimpan.",
+   "good": "Lumsum dibayar sekaligus sesuai standar. Riil dibayar sesuai bukti pengeluaran."
+  },
+  {
+   "title": "“Harian = representasi”",
+   "bad": "Semua pelaksana dikira berhak dua-duanya, tinggal dimasukkan ke rincian biaya.",
+   "good": "Uang harian untuk pelaksana. Representasi hanya untuk pejabat tertentu. Cek aturan."
+  }
+ ],
+ "close": {
+  "title": "Istilah mana yang <span class='acc'>paling bikin bingung</span>?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan yang sering dinas luar."
+ }
+}

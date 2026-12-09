@@ -1,0 +1,92 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ruang_rapat",
+   "char": "ppk",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "STUDI KASUS PPK",
+   "title": "Pekerjaan tambah sudah selesai, <b>tapi tidak bisa dibayar?</b>",
+   "vo": "Pekerjaan tambahnya sudah selesai, tapi kok nggak bisa dibayar?"
+  },
+  {
+   "type": "dialog",
+   "bg": "ruang_rapat",
+   "left": {
+    "char": "ppk",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "asn_pria",
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "right",
+     "text": "Pak, sekalian tambah satu ruangan ya?"
+    },
+    {
+     "who": "left",
+     "text": "Oke, kerjakan saja dulu. Suratnya nanti."
+    }
+   ],
+   "vo": "Ini kisah fiktif Pak Dimas, seorang PPK. Penyedia minta izin tambah pekerjaan, dan Pak Dimas cuma setuju lisan."
+  },
+  {
+   "type": "doc",
+   "bg": "kantor_keuangan",
+   "char": "ppk",
+   "doc_title": "TAGIHAN PEKERJAAN TAMBAH",
+   "rows": [
+    "Kontrak awal",
+    "Persetujuan tertulis",
+    "Adendum kontrak"
+   ],
+   "stamp": "REVISI ✕",
+   "good": false,
+   "caption": "Tidak ada dasar tertulisnya.",
+   "vo": "Saat ditagih, berkasnya dikembalikan. Pekerjaannya ada, tapi dasar tertulisnya nggak ada."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "ppk",
+   "num": "01",
+   "title": "Minta usulan tertulis",
+   "text": "Setiap perubahan pekerjaan dicatat hitam di atas putih.",
+   "vo": "Pertama, minta usulan perubahan secara tertulis."
+  },
+  {
+   "type": "point",
+   "bg": "kantor_keuangan",
+   "char": "bendahara",
+   "num": "02",
+   "title": "Cek anggarannya dulu",
+   "text": "Pastikan dananya masih tersedia sebelum menyetujui.",
+   "vo": "Kedua, cek dulu apakah anggarannya masih tersedia."
+  },
+  {
+   "type": "point",
+   "bg": "ruang_rapat",
+   "char": "ppk",
+   "num": "03",
+   "title": "Adendum dulu, baru kerja",
+   "text": "Tuangkan perubahan dalam adendum sebelum pekerjaan dimulai.",
+   "vo": "Ketiga, tuangkan dalam adendum kontrak sebelum pekerjaannya dimulai."
+  },
+  {
+   "type": "cta",
+   "bg": "kantor_dinas_luar",
+   "chars": [
+    "ppk",
+    "pejabat_pengadaan",
+    "bendahara"
+   ],
+   "title": "Simpan sebelum setuju perubahan kontrak",
+   "sub": "Tips keuangan & pengadaan daerah tiap hari",
+   "vo": "Simpan video ini sebelum kamu setuju perubahan kontrak, dan follow untuk tips pengadaan tiap hari."
+  }
+ ]
+}
