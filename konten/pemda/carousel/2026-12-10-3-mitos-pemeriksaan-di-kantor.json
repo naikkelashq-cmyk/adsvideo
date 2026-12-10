@@ -1,0 +1,36 @@
+{
+ "slug": "3-mitos-pemeriksaan-di-kantor",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "biru-toska",
+ "bad_label": "✕ Mitos",
+ "good_label": "✓ Fakta",
+ "cover": {
+  "kicker": "ASN · Pemeriksaan & Tindak Lanjut",
+  "title": "3 Mitos <span class='acc'>Pemeriksaan</span> yang Bikin Kantor Panik",
+  "sub": "Tiap kali ada pemeriksaan, suasana kantor tegang. Sering kali yang bikin repot justru salah paham ini.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Diperiksa = pasti ada salah”",
+   "bad": "Pemeriksaan dianggap tanda ada masalah, jadi semua orang defensif dan data ditahan.",
+   "good": "Pemeriksaan itu proses rutin. Data lengkap dan jujur bikin prosesnya lancar."
+  },
+  {
+   "title": "“Itu urusan bendahara saja”",
+   "bad": "Semua permintaan data dilempar ke bendahara, padahal buktinya ada di banyak bidang.",
+   "good": "Tiap pelaksana kegiatan simpan buktinya. Tunjuk satu penghubung untuk tim pemeriksa."
+  },
+  {
+   "title": "“Rekomendasi bisa nanti”",
+   "bad": "Rekomendasi disimpan di map, baru dibuka lagi menjelang pemeriksaan berikutnya.",
+   "good": "Buat rencana aksi, tunjuk penanggung jawab, kumpulkan bukti tindak lanjut sejak awal."
+  }
+ ],
+ "close": {
+  "title": "Mitos mana yang <span class='acc'>masih sering kamu dengar</span>?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan kantor sebelum musim pemeriksaan."
+ }
+}
