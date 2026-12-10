@@ -9,3 +9,4 @@
 | 2026-12-08 | carousel 10:00 | Paket Dokumen Inti Kepala Instalasi Radiologi 2026 (579398fa-0224-4d49-98cf-9f06b21a3962) | kepala-instalasi-radiologi-promo |
 | 2026-12-09 | reels 15:00 (biasa VO) | Paket Dokumen Inti Tim Mutu & Keselamatan Pasien Puskesmas 2027 (def3be42-e849-45ed-ab91-0e0adf7f59bd) | tim-mutu-kp-puskesmas-promo |
 | 2026-12-10 | carousel 10:00 | Paket Dokumen Inti Perencanaan Kebutuhan SDM Kesehatan (ABK Kes) 2026 (71ab695e-9f12-4889-81cb-95bdd18f23ab) | abk-kes-promo |
+| 2026-12-11 | reels 15:00 (karakter VO) | Kit Simulasi Telusur Surveior Ketua Pokja Akreditasi RS 2026 (bea8e4a1-b47b-46cf-aa2b-685a8f7901b2) | kit-simulasi-telusur-surveior-promo |

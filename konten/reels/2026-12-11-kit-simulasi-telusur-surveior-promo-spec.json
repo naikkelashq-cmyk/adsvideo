@@ -1,0 +1,28 @@
+{
+  "brand": "nkhq",
+  "scenes": [
+    {"type": "hook", "bg": "bangsal_rs", "char": "dokter_wanita", "mood": "sad", "papers": true,
+     "kicker": "KETUA POKJA AKREDITASI RS", "title": "Surveior segera datang, <b>staf masih gugup diwawancara?</b>",
+     "vo": "Ketua pokja, surveior datang sebentar lagi, tapi stafmu masih gugup kalau diwawancara?"},
+    {"type": "checklist", "bg": "bangsal_rs", "char": "dokter_wanita", "mood": "sad", "title": "Yang sering terjadi",
+     "items": ["Dokumen lengkap, staf gugup", "Unit terlemah belum ketahuan", "Temuan simulasi tak ditutup"],
+     "vo": "Dokumen sudah lengkap, tapi unit mana yang paling lemah belum ketahuan, dan temuan simulasi tidak pernah ditutup."},
+    {"type": "dialog", "bg": "nurse_station",
+     "left": {"char": "dokter", "mood": "happy"}, "right": {"char": "perawat", "mood": "sad"},
+     "lines": [{"who": "left", "text": "Coba jelaskan alur kerja di unit ini."},
+               {"who": "right", "text": "Eh… sebentar, saya cek dulu."}],
+     "vo": "Begitu ditanya alur kerja, jawabannya masih ragu-ragu."},
+    {"type": "compare", "bg": "bangsal_rs", "char": "dokter_wanita",
+     "bad": "Simulasi sekali, tanpa skor", "good": "Dua putaran, skor per unit",
+     "bad_label": "✕ Biasanya", "good_label": "✓ Lebih siap",
+     "vo": "Simulasi cukup sekali tanpa skor? Lebih aman dua putaran, dengan skor kesiapan tiap unit."},
+    {"type": "product", "image": "/tmp/produk.webp", "char": "dokter_wanita", "badge": "PROMO",
+     "name": "Kit Simulasi Telusur Surveior 2026", "price": "149.000", "normal_price": "1.699.000",
+     "bullets": ["Bank wawancara 16 unit", "Excel skor TL/TS/TT", "3 SK, pedoman, 15 SOP"],
+     "vo": "Kit Simulasi Telusur Surveior berisi bank wawancara enam belas unit, Excel skor kesiapan otomatis, register temuan, dan lima belas SOP. Cuma seratus empat puluh sembilan ribu."},
+    {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "dokter_wanita", "dokter"],
+     "title": "Latih tim sebelum surveior datang", "sub": "Info & order lewat link di bio",
+     "pills": ["Link di bio", "Follow @naik_kelas_id"],
+     "vo": "Cek link di bio sekarang, dan follow naik kelas id untuk tips nakes tiap hari."}
+  ]
+}

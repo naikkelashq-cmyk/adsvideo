@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-mencatat-balance-cairan",
+ "cover": {
+  "kicker": "Asuhan Keperawatan",
+  "title": "3 Kesalahan Saat <span class='acc'>Mencatat Balance Cairan</span>",
+  "sub": "Angka di lembar observasi rapi… tapi benarkah sesuai yang terjadi?",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Dicatat di akhir shift",
+   "bad": "Semua minum, infus, dan urine baru ditulis menjelang operan, mengandalkan ingatan.",
+   "good": "Catat setiap kali cairan masuk atau keluar, langsung di lembar observasi pasien."
+  },
+  {
+   "title": "Urine cuma diperkirakan",
+   "bad": "Volume urine ditulis “kira-kira setengah pispot”, tanpa diukur.",
+   "good": "Ukur pakai gelas ukur atau skala urine bag, tulis angka dan jamnya."
+  },
+  {
+   "title": "Keluarga tidak dilibatkan",
+   "bad": "Minum dari rumah dan muntah tidak tercatat karena keluarga tak tahu harus lapor.",
+   "good": "Jelaskan ke keluarga apa yang perlu dicatat, beri gelas ukur, cek tiap kunjungan."
+  }
+ ],
+ "close": {
+  "title": "Kesalahan mana yang paling sering <span class='acc'>di ruanganmu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim jagamu."
+ },
+ "bad_label": "✕ Yang sering terjadi",
+ "good_label": "✓ Lebih akurat"
+}
