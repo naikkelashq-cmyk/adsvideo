@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA INSTALASI REKAM MEDIS", "title": "Pindah ke RME, tapi <b>SPO-nya masih versi kertas?</b>", "sub": "Geser, ini yang bisa bikin kerjamu lebih rapi."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["SPO lama belum menyesuaikan RME", "Pedoman integrasi SATUSEHAT belum ada", "Monitoring kepatuhan masih manual"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Instalasi Rekam Medis & SATUSEHAT 2026", "tagline": "Dokumen siap pakai untuk RME terintegrasi SATUSEHAT"},
+  "isi": {"title": "Isi paketnya", "items": ["Peta dasar hukum 2026", "SK, pedoman & 25 SPO terperinci", "10 formulir kunci", "5 Excel otomatis untuk monitoring", "5 instrumen supervisi + checklist telusur 12 area"]},
+  "cta": {"title": "Rapikan sebelum audit berikutnya", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
