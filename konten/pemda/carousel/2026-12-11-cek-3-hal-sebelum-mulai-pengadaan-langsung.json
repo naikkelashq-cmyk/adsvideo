@@ -1,0 +1,36 @@
+{
+ "slug": "cek-3-hal-sebelum-mulai-pengadaan-langsung",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "navy-emas",
+ "bad_label": "✕ Kalau dilewati",
+ "good_label": "✓ Cek ini dulu",
+ "cover": {
+  "kicker": "Pejabat Pengadaan · PPTK",
+  "title": "Cek 3 Hal Ini Sebelum Mulai <span class='acc'>Pengadaan Langsung</span>",
+  "sub": "Banyak masalah pengadaan sebenarnya bisa dicegah di menit pertama, sebelum ada yang dipesan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Kebutuhan & spesifikasi jelas",
+   "bad": "Spesifikasi ditulis seadanya, barang datang beda dengan yang dibutuhkan bidang.",
+   "good": "Tulis spesifikasi, jumlah, dan kapan dibutuhkan. Minta pengguna barang ikut mengecek."
+  },
+  {
+   "title": "Anggarannya benar-benar ada",
+   "bad": "Pesan dulu, baru cek rekening belanja. Ternyata kodenya beda atau pagunya kurang.",
+   "good": "Cocokkan dengan DPA dulu: kode rekening, sisa pagu, dan jadwal anggaran kasnya."
+  },
+  {
+   "title": "Harga punya pembanding",
+   "bad": "Harga cuma dari satu toko langganan, tanpa catatan kenapa toko itu yang dipilih.",
+   "good": "Bandingkan beberapa sumber harga. Simpan tangkapan layar dan catatan alasannya."
+  }
+ ],
+ "close": {
+  "title": "Poin mana yang <span class='acc'>paling sering kelewat</span> di kantormu?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke pejabat pengadaan dan PPTK di kantormu."
+ }
+}

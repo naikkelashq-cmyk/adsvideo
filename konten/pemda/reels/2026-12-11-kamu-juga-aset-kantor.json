@@ -1,0 +1,34 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {"type": "hook", "bg": "kantor_dinas_luar", "char": "asn_pria", "mood": "sad", "papers": true,
+   "kicker": "ASN · AKHIR TAHUN",
+   "title": "Kerjaan numpuk, <b>harus beres sendirian?</b>",
+   "vo": "Desember, kerjaan numpuk, dan kamu merasa harus membereskan semuanya sendirian?"},
+  {"type": "compare", "bg": "kantor_keuangan", "char": "asn_pria",
+   "bad_label": "✕ Pola capek", "good_label": "✓ Pola waras",
+   "bad": "Semua dikerjakan sendiri, lembur tiap malam",
+   "good": "Target kecil per hari, minta bantuan lebih awal",
+   "vo": "Tenang. Kerja keras itu bagus, tapi kerja sendirian sampai tumbang itu bukan prestasi."},
+  {"type": "dialog", "bg": "ruang_rapat",
+   "left": {"char": "asn_pria", "mood": "happy"}, "right": {"char": "pptk", "mood": "happy"},
+   "lines": [
+    {"who": "left", "text": "Saya agak kewalahan, boleh bagi tugas?"},
+    {"who": "right", "text": "Boleh. Saya pegang rekapnya, ya."}
+   ],
+   "vo": "Bilang lebih awal kalau kewalahan. Rekan kerja biasanya senang dibagi tugas yang jelas."},
+  {"type": "checklist", "bg": "kantor_dinas_luar", "char": "asn_pria",
+   "title": "Mulai besok pagi",
+   "items": ["Tulis 3 target hari ini", "Kerjakan yang paling berat dulu", "Bagi tugas sejak awal minggu", "Pulang, istirahat cukup"],
+   "vo": "Mulai besok, tulis tiga target saja. Kerjakan yang paling berat dulu, lalu pulang dan istirahat cukup."},
+  {"type": "point", "bg": "kantor_dinas_luar", "char": "pptk", "num": "!",
+   "title": "Kamu juga aset kantor",
+   "text": "Badan sehat dan kepala jernih bikin kerjaan rapi sampai tutup tahun.",
+   "vo": "Ingat, kamu juga aset kantor. Kepala yang jernih bikin kerjaan rapi sampai tutup tahun."},
+  {"type": "cta", "bg": "kantor_dinas_luar", "chars": ["pptk", "asn_pria", "bendahara"],
+   "title": "Kirim ke rekan yang lembur terus",
+   "sub": "Tips kerja ASN tiap hari",
+   "pills": ["Simpan", "Follow @pemdanaikkelas"],
+   "vo": "Simpan video ini, kirim ke rekan yang lagi lembur terus, dan follow untuk tips kerja ASN tiap hari."}
+ ]
+}
