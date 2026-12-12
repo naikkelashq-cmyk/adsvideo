@@ -1,0 +1,36 @@
+{
+ "slug": "3-tanda-kas-belum-siap-tutup-tahun",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "krem-bata",
+ "bad_label": "⚠ Tanda bahaya",
+ "good_label": "✓ Langkah aman",
+ "cover": {
+  "kicker": "Bendahara Pengeluaran · PPK-SKPD",
+  "title": "3 Tanda Kas Kamu <span class='acc'>Belum Siap</span> Tutup Tahun",
+  "sub": "Desember tinggal hitungan hari. Cek tiga tanda ini sekarang, selagi masih sempat dibereskan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Saldo buku kas beda dengan bank",
+   "bad": "Saldo buku kas dan rekening koran beda, selisihnya “nanti saja” dicari.",
+   "good": "Cocokkan buku kas dengan rekening koran sekarang. Catat dan telusuri tiap selisih."
+  },
+  {
+   "title": "Sisa uang belum jelas setornya",
+   "bad": "Sisa uang kegiatan masih dipegang, belum jelas kapan dan ke mana disetor.",
+   "good": "Konfirmasi jadwal setor sisa uang ke kas daerah, lalu simpan bukti setornya di berkas."
+  },
+  {
+   "title": "Pajak terpotong belum disetor",
+   "bad": "Pajak sudah dipotong dari pembayaran, tapi bukti setornya belum ada di berkas.",
+   "good": "Cocokkan buku pembantu pajak dengan bukti setor. Setor yang tertunda sebelum kas ditutup."
+  }
+ ],
+ "close": {
+  "title": "Tanda mana yang <span class='acc'>paling sering muncul</span> di kantormu?",
+  "sub": "Tulis nomornya di komentar. Simpan & bagikan ke bendahara dan PPK-SKPD di kantormu."
+ }
+}
