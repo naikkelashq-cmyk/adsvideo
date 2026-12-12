@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-menerima-pasien-baru",
+ "cover": {
+  "kicker": "Asuhan Keperawatan",
+  "title": "3 Kesalahan Saat <span class='acc'>Menerima Pasien Baru</span>",
+  "sub": "Menit-menit pertama di ruangan menentukan rasa aman pasien dan keluarganya.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Langsung diantar ke bed",
+   "bad": "Pasien buru-buru dipindah ke bed tanpa mencocokkan identitas karena ruangan sedang ramai.",
+   "good": "Cocokkan gelang identitas dengan nama & tanggal lahir saat serah terima, sesuai SPO RS."
+  },
+  {
+   "title": "Ruangan tidak dikenalkan",
+   "bad": "Pasien & keluarga bingung cara memanggil perawat, letak kamar mandi, dan jam kunjung.",
+   "good": "Kenalkan bel pasien, kamar mandi, jam kunjung, dan nama perawat yang bertanggung jawab."
+  },
+  {
+   "title": "Pengkajian awal ditunda",
+   "bad": "Pengkajian & penilaian risiko jatuh baru diisi menjelang operan, saat pasien sudah tidur.",
+   "good": "Lakukan pengkajian awal segera, sesuai batas waktu di SPO ruangan, lalu catat saat itu."
+  }
+ ],
+ "close": {
+  "title": "Mana yang paling sering terjadi <span class='acc'>di ruanganmu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim jagamu."
+ },
+ "bad_label": "✕ Kebiasaan keliru",
+ "good_label": "✓ Coba begini"
+}

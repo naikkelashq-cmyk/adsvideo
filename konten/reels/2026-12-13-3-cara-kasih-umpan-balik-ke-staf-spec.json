@@ -1,0 +1,31 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "puskesmas_luar", "char": "kapus", "mood": "sad", "papers": false,
+   "kicker": "KEPALA PUSKESMAS", "title": "Niatnya kasih masukan, <b>staf malah down?</b>",
+   "vo": "Niatnya kasih masukan ke staf, tapi malah bikin dia down?"},
+  {"type": "dialog", "bg": "puskesmas_luar",
+   "left": {"char": "kapus", "mood": "happy"}, "right": {"char": "bidan", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Laporanmu kok berantakan lagi?"},
+             {"who": "right", "text": "Iya, Bu… maaf."}],
+   "vo": "Kalimat seperti, laporanmu berantakan lagi, bikin orang membela diri, bukan memperbaiki."},
+  {"type": "compare", "bg": "nurse_station", "char": "kapus",
+   "bad": "Ditegur di depan semua orang saat apel pagi.", "good": "Bicara empat mata, di waktu yang tenang.",
+   "bad_label": "✕ Bikin down", "good_label": "✓ Bikin tumbuh",
+   "vo": "Pertama, pilih tempatnya. Jangan di depan banyak orang. Ajak bicara empat mata, di waktu yang tenang."},
+  {"type": "point", "bg": "nurse_station", "char": "perawat", "num": "02",
+   "title": "Sebut perilaku, bukan orang",
+   "text": "“Tabel cakupan bulan ini belum diisi”, bukan “kamu ceroboh”.",
+   "vo": "Kedua, sebut perilakunya, bukan orangnya. Tabel cakupan belum diisi, bukan kamu ceroboh."},
+  {"type": "point", "bg": "nurse_station", "char": "kapus", "num": "03",
+   "title": "Tutup dengan langkah bersama",
+   "text": "Sepakati satu perbaikan, kapan dicek lagi, dan tawarkan bantuan.",
+   "vo": "Ketiga, tutup dengan langkah bersama. Sepakati satu perbaikan, kapan dicek lagi, dan tawarkan bantuan."},
+  {"type": "checklist", "bg": "puskesmas_luar", "char": "kapus", "title": "Sebelum memberi masukan",
+   "items": ["Tempat tenang, empat mata", "Sebut perilaku yang terlihat", "Dengarkan alasannya dulu", "Sepakati satu langkah"],
+   "vo": "Dan dengarkan dulu alasannya. Kadang masalahnya ada di beban kerja, bukan niatnya."},
+  {"type": "cta", "bg": "puskesmas_luar", "chars": ["bidan", "kapus", "perawat"],
+   "title": "Simpan buat bekal sebelum menegur", "sub": "Tips pemimpin nakes tiap hari",
+   "vo": "Simpan video ini, dan follow naik kelas id untuk tips pemimpin nakes lainnya."}
+ ]
+}
