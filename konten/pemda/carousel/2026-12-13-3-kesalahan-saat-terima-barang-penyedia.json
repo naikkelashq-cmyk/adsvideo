@@ -1,0 +1,36 @@
+{
+ "slug": "3-kesalahan-saat-terima-barang-penyedia",
+ "brand": "PEMDA NAIK KELAS",
+ "brand_mark": "P",
+ "handle": "@pemdanaikkelas",
+ "theme": "putih-hijau",
+ "bad_label": "✕ Kesalahan",
+ "good_label": "✓ Lakukan ini",
+ "cover": {
+  "kicker": "PPK · PPTK · Pengurus Barang",
+  "title": "3 Kesalahan Saat <span class='acc'>Terima Barang</span> dari Penyedia",
+  "sub": "Barang datang, langsung tanda tangan? Tahan dulu. Cek tiga hal ini sebelum berita acara diteken.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "“Hitung dus, beres”",
+   "bad": "Barang dihitung per dus saja, isi dan kondisinya baru dibuka minggu depan.",
+   "good": "Buka dan cek saat itu juga: jumlah, kondisi fisik, dan fungsi barang. Foto hasilnya."
+  },
+  {
+   "title": "“Spesifikasi kira-kira sama”",
+   "bad": "Merek dan tipe beda dari kontrak, tapi diterima karena katanya setara.",
+   "good": "Cocokkan satu per satu dengan spesifikasi di kontrak. Beda? Catat dan konsultasikan ke PPK."
+  },
+  {
+   "title": "“BAST diteken duluan”",
+   "bad": "Berita acara ditandatangani lebih dulu, barangnya menyusul dikirim.",
+   "good": "Tanda tangan setelah barang benar-benar diterima dan diperiksa. Tanggalnya sesuai kenyataan."
+  }
+ ],
+ "close": {
+  "title": "Di kantormu, yang paling <span class='acc'>sering kejadian</span> nomor berapa?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke PPK dan pengurus barang di kantormu."
+ }
+}

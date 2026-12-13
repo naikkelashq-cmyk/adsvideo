@@ -1,0 +1,22 @@
+{
+ "brand": "pemda",
+ "scenes": [
+  {"type":"hook","bg":"kantor_keuangan","char":"verifikator","mood":"sad","papers":true,
+   "kicker":"SPJ PERJALANAN DINAS","title":"Pulang dinas, <b>SPJ-nya malah tertahan?</b>",
+   "vo":"Pulang dinas, eh SPJ-nya malah tertahan berminggu-minggu?"},
+  {"type":"dialog","bg":"kantor_keuangan","left":{"char":"verifikator","mood":"happy"},"right":{"char":"asn_pria","mood":"sad"},
+   "lines":[{"who":"left","text":"Struk hotelnya mana, Pak? Tanggalnya juga beda."},{"who":"right","text":"Aduh, struknya ketinggalan di tas."}],
+   "vo":"Verifikator nanya, struk hotelnya mana? Tanggalnya juga beda. Aduh, ketinggalan di tas."},
+  {"type":"point","bg":"kantor_keuangan","char":"verifikator","num":"01","title":"Kumpulkan bukti hari itu","text":"Tiket, boarding pass, struk hotel. Foto dan simpan satu map.",
+   "vo":"Langkah pertama, kumpulkan bukti di hari itu juga. Tiket, boarding pass, struk hotel, langsung foto dan simpan satu map."},
+  {"type":"point","bg":"kantor_keuangan","char":"asn_pria","num":"02","title":"Samakan tanggalnya","text":"Tanggal di bukti harus cocok dengan surat tugas dan SPD.",
+   "vo":"Kedua, samakan tanggalnya. Tanggal di bukti harus cocok dengan surat tugas dan SPD."},
+  {"type":"point","bg":"kantor_keuangan","char":"verifikator","num":"03","title":"Lengkapi tanda tangan","text":"Cek kolom tanda tangan dan cap di SPD sebelum pulang.",
+   "vo":"Ketiga, cek tanda tangan dan cap di SPD sebelum kamu pulang."},
+  {"type":"doc","bg":"kantor_keuangan","char":"verifikator","doc_title":"SPJ PERJALANAN DINAS","rows":["Surat tugas","SPD + cap tujuan","Tiket pesawat","Struk hotel"],
+   "stamp":"LOLOS ✓","good":true,"caption":"Rapi dari awal, nggak bolak-balik.",
+   "vo":"Hasilnya, berkas rapi dari awal, verifikasi jauh lebih lancar."},
+  {"type":"cta","bg":"kantor_dinas_luar","chars":["asn_pria","verifikator","bendahara"],"title":"Simpan sebelum dinas berikutnya","sub":"Tips keuangan daerah tiap hari",
+   "vo":"Simpan video ini sebelum dinas berikutnya, dan follow untuk tips keuangan daerah tiap hari."}
+ ]
+}
