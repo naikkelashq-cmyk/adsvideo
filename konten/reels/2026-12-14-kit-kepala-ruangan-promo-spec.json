@@ -1,0 +1,94 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "nurse_station",
+   "char": "kepala_ruangan",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "KEPALA RUANGAN",
+   "title": "Diminta bukti supervisi, <b>map ruangan masih kosong?</b>",
+   "vo": "Karu, diminta SPO dan bukti supervisi, tapi map ruanganmu masih kosong?"
+  },
+  {
+   "type": "dialog",
+   "bg": "nurse_station",
+   "left": {
+    "char": "perawat_pria",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "kepala_ruangan",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Karu, catatan supervisi bulan lalu ada di mana?"
+    },
+    {
+     "who": "right",
+     "text": "Supervisinya jalan… tapi nggak pernah dicatat."
+    }
+   ],
+   "vo": "Supervisi sebenarnya jalan, tapi tidak pernah dicatat. Ujungnya lembur menyusun dokumen dari nol."
+  },
+  {
+   "type": "doc",
+   "bg": "bangsal_rs",
+   "char": "kepala_ruangan",
+   "doc_title": "MAP DOKUMEN RUANGAN",
+   "rows": [
+    "SPO ruangan",
+    "Bukti supervisi",
+    "Audit askep"
+   ],
+   "stamp": "KOSONG",
+   "good": false,
+   "caption": "Tiap telusur, lembur dari nol.",
+   "vo": "Dokumen warisan karu lama sebagian hilang, dan audit dokumentasi belum pernah terstruktur."
+  },
+  {
+   "type": "compare",
+   "bg": "nurse_station",
+   "char": "kepala_ruangan",
+   "bad": "Supervisi jalan, tanpa catatan",
+   "good": "Tiap supervisi jadi bukti tertulis",
+   "bad_label": "✕ Sebelum",
+   "good_label": "✓ Sesudah",
+   "vo": "Dengan instrumen yang tepat, setiap supervisi langsung jadi bukti tertulis."
+  },
+  {
+   "type": "product",
+   "image": "/tmp/produk.webp",
+   "char": "kepala_ruangan",
+   "badge": "PROMO",
+   "name": "Paket Dokumen Inti Kepala Ruangan 2026",
+   "price": "149.000",
+   "normal_price": "1.699.000",
+   "bullets": [
+    "35 SPO format baku",
+    "Instrumen supervisi & audit",
+    "5 alat kerja otomatis"
+   ],
+   "vo": "Paket Dokumen Inti Kepala Ruangan berisi tiga puluh lima SPO format baku, instrumen supervisi dan audit, plus lima alat kerja otomatis. Cuma seratus empat puluh sembilan ribu."
+  },
+  {
+   "type": "cta",
+   "bg": "bangsal_rs",
+   "chars": [
+    "perawat",
+    "kepala_ruangan",
+    "perawat_pria"
+   ],
+   "title": "Map ruangan rapi sebelum telusur",
+   "sub": "Info & order lewat link di bio",
+   "pills": [
+    "Link di bio",
+    "Follow @naik_kelas_id"
+   ],
+   "vo": "Cek link di bio sekarang, dan follow naik kelas id untuk tips nakes tiap hari."
+  }
+ ]
+}

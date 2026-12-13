@@ -1,0 +1,32 @@
+{
+ "slug": "3-cara-tetap-tenang-saat-ruangan-kacau",
+ "cover": {
+  "kicker": "Motivasi Naik Kelas",
+  "title": "3 Cara Tetap Tenang Saat <span class='acc'>Ruangan Lagi Kacau</span>",
+  "sub": "Pasien datang bersamaan, telepon berdering, tim menunggu arahan. Ini yang bisa kamu lakukan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Semua dikerjakan sekaligus",
+   "bad": "Panik, pindah dari satu tugas ke tugas lain, akhirnya ada yang terlewat.",
+   "good": "Berhenti lima detik, tarik napas, lalu tentukan satu hal paling mendesak dulu."
+  },
+  {
+   "title": "Minta tolong tanpa nama",
+   "bad": "“Tolong bantu!” diteriakkan ke semua orang, tapi tidak ada yang tahu harus apa.",
+   "good": "Sebut nama dan tugasnya: “Rina, ambil troli. Dodi, hubungi dokter jaga.”"
+  },
+  {
+   "title": "Lewat begitu saja",
+   "bad": "Setelah reda langsung lanjut kerja, kejadian tadi tidak pernah dibahas.",
+   "good": "Ajak tim ngobrol lima menit: apa yang lancar, apa yang perlu diperbaiki."
+  }
+ ],
+ "close": {
+  "title": "Kapan terakhir ruanganmu <span class='acc'>sekacau itu?</span>",
+  "sub": "Ceritakan di komentar. Simpan & bagikan ke tim jagamu."
+ },
+ "bad_label": "✕ Saat panik",
+ "good_label": "✓ Lebih tenang"
+}

@@ -11,3 +11,4 @@
 | 2026-12-10 | carousel 10:00 | Paket Dokumen Inti Perencanaan Kebutuhan SDM Kesehatan (ABK Kes) 2026 (71ab695e-9f12-4889-81cb-95bdd18f23ab) | abk-kes-promo |
 | 2026-12-11 | reels 15:00 (karakter VO) | Kit Simulasi Telusur Surveior Ketua Pokja Akreditasi RS 2026 (bea8e4a1-b47b-46cf-aa2b-685a8f7901b2) | kit-simulasi-telusur-surveior-promo |
 | 2026-12-12 | carousel 10:00 | Paket Dokumen Inti Kepala Instalasi Rekam Medis & SATUSEHAT 2026 (7e823780-023d-4aad-ab51-738f9a0459a4) | rekam-medis-satusehat-promo |
+| 2026-12-14 | reels 15:00 (karakter VO) | PAKET KIT KEPALA RUANGAN / Paket Dokumen Inti Kepala Ruangan 2026 (bbd6b598-85bf-4b2c-a6a1-23e3290477ab) | kit-kepala-ruangan-promo |
