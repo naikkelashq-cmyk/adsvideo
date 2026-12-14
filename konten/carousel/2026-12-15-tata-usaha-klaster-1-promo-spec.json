@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "PJ KLASTER 1 & STAF TU PUSKESMAS", "title": "KGB pegawai baru ketahuan <b>setelah lewat?</b>", "sub": "Geser, ada cara biar urusan TU nggak kecolongan lagi."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["SIP nakes habis tanpa ada yang mengingatkan", "Saldo cuti dihitung manual, sering beda", "Nomor surat ganda, laporan SPPD tertunda"]},
+  "product": {"name": "Paket Dokumen Inti Tata Usaha & Klaster 1 Manajemen Puskesmas 2027", "tagline": "Paket siap edit: Excel, SK, SOP, formulir & contoh laporan"},
+  "isi": {"title": "Isi paketnya", "items": ["Excel database pegawai + alarm KGB, pangkat, pensiun, SIP", "Excel saldo cuti & ketidakhadiran otomatis", "Agenda surat, nomor surat & register SPPD", "Kalkulator SKM/IKM 9 unsur", "6 SK, 20 SOP, 24 formulir, 8 template surat"]},
+  "cta": {"title": "Rapikan TU sebelum 2027 mulai", "price": "149.000", "normal_price": "1.399.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
