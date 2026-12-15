@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-edukasi-obat-pasien-pulang",
+ "cover": {
+  "kicker": "Farmasi & Pasien Pulang",
+  "title": "3 Kesalahan Saat <span class='acc'>Edukasi Obat</span> Pasien Pulang",
+  "sub": "Obatnya sudah benar, tapi di rumah tetap salah minum. Sering di sini letak masalahnya.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Penjelasan cuma sekali lewat",
+   "bad": "Semua obat dijelaskan cepat sambil menyerahkan kantong, pasien mengangguk saja.",
+   "good": "Minta pasien atau keluarga mengulang cara minumnya dengan kata-kata mereka sendiri."
+  },
+  {
+   "title": "Yang dijelaskan hanya pasien",
+   "bad": "Pasien lansia mengantuk, padahal yang menyiapkan obat di rumah adalah anaknya.",
+   "good": "Tanyakan siapa yang menyiapkan obat di rumah, lalu libatkan dia saat penjelasan."
+  },
+  {
+   "title": "Aturan pakai cuma di etiket",
+   "bad": "“3x1” ditulis kecil di etiket, pasien bingung jam berapa dan sebelum atau sesudah makan.",
+   "good": "Tulis jadwal jam minum yang jelas, beri tanda obat yang tidak boleh dihentikan sendiri."
+  }
+ ],
+ "close": {
+  "title": "Cara edukasi obat apa yang paling ampuh <span class='acc'>di unitmu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan farmasi dan perawat."
+ },
+ "bad_label": "✕ Kebiasaan keliru",
+ "good_label": "✓ Lebih aman"
+}
