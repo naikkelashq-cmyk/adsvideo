@@ -1,0 +1,28 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "puskesmas_luar", "char": "kapus", "mood": "sad", "papers": true,
+   "kicker": "KEPALA PUSKESMAS", "title": "Dokumen manajemen <b>masih tercecer?</b>",
+   "vo": "Kepala Puskesmas, dokumen manajemenmu masih tercecer di mana-mana?"},
+  {"type": "doc", "bg": "puskesmas_luar", "char": "kapus", "doc_title": "MAP MANAJEMEN PUSKESMAS",
+   "rows": ["SK penanggung jawab klaster", "Uraian tugas", "Laporan kinerja triwulan", "Bukti audit internal"],
+   "stamp": "BELUM LENGKAP", "good": false, "caption": "Diminta mendadak, filenya entah di mana.",
+   "vo": "SK penanggung jawab klaster, uraian tugas, laporan kinerja triwulan. Diminta mendadak, filenya entah di mana."},
+  {"type": "dialog", "bg": "puskesmas_luar",
+   "left": {"char": "bidan", "mood": "happy"}, "right": {"char": "kapus", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Bu, SOP lokmin yang terbaru ada?"},
+             {"who": "right", "text": "Aduh, masih versi lama..."}],
+   "vo": "Staf tanya SOP lokakarya mini terbaru, ternyata masih versi lama."},
+  {"type": "checklist", "bg": "puskesmas_luar", "char": "kapus", "title": "Yang sudah disiapkan",
+   "items": ["SK struktur klaster & PJ", "SOP RUK-RPK & lokmin", "SOP supervisi klaster & pustu", "Kebijakan mutu"],
+   "vo": "Di paket ini sudah ada SK struktur klaster, SOP perencanaan dan lokmin, supervisi klaster dan pustu, sampai kebijakan mutu."},
+  {"type": "product", "image": "/tmp/produk.webp", "char": "kapus", "badge": "PROMO",
+   "name": "Dokumen Inti Kepala Puskesmas ILP 2026", "price": "149.000", "normal_price": "1.699.000",
+   "bullets": ["40 dokumen siap edit", "3 alat Excel", "Laporan kinerja & audit"],
+   "vo": "Paket Dokumen Inti Kepala Puskesmas ILP. Empat puluh dokumen manajemen siap edit, plus tiga alat Excel."},
+  {"type": "cta", "bg": "puskesmas_luar", "chars": ["bidan", "kapus", "dokter"],
+   "title": "Rapikan dokumen sebelum 2027", "sub": "Promo Rp149.000 · info & order lewat link di bio",
+   "pills": ["Link di bio", "Follow @naik_kelas_id"],
+   "vo": "Cukup seratus empat puluh sembilan ribu. Cek link di bio, dan follow untuk tips manajemen puskesmas."}
+ ]
+}

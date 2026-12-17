@@ -1,0 +1,32 @@
+{
+ "slug": "3-cara-jaga-semangat-saat-kerja-monoton",
+ "cover": {
+  "kicker": "Motivasi Naik Kelas",
+  "title": "3 Cara Jaga <span class='acc'>Semangat</span> Saat Kerja Terasa Monoton",
+  "sub": "Hari-hari terasa sama? Itu wajar. Yang penting, jangan dibiarkan terlalu lama.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Kerja jalan otomatis",
+   "bad": "Tiap shift cuma menyelesaikan daftar tugas sampai jam pulang, lalu besok terulang lagi.",
+   "good": "Pilih satu hal kecil yang ingin kamu kerjakan lebih baik hari ini, cek di akhir shift."
+  },
+  {
+   "title": "Belajar cuma kalau disuruh",
+   "bad": "Materi baru baru dibuka kalau ada pelatihan wajib atau menjelang penilaian.",
+   "good": "Tiap minggu tanya satu hal ke rekan yang lebih paham, lalu catat jawabannya."
+  },
+  {
+   "title": "Lupa alasanmu memulai",
+   "bad": "Yang diingat cuma capeknya, padahal ada pasien yang pulang lebih baik karena kamu.",
+   "good": "Tulis satu momen bermakna tiap minggu, baca lagi saat semangatmu sedang turun."
+  }
+ ],
+ "close": {
+  "title": "Apa yang bikin kamu tetap <span class='acc'>semangat kerja?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan yang lagi jenuh."
+ },
+ "bad_label": "✕ Saat jenuh",
+ "good_label": "✓ Coba ini"
+}

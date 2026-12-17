@@ -14,3 +14,4 @@
 | 2026-12-14 | reels 15:00 (karakter VO) | PAKET KIT KEPALA RUANGAN / Paket Dokumen Inti Kepala Ruangan 2026 (bbd6b598-85bf-4b2c-a6a1-23e3290477ab) | kit-kepala-ruangan-promo |
 | 2026-12-15 | carousel 10:00 | Paket Dokumen Inti Tata Usaha & Klaster 1 Manajemen Puskesmas 2027 (ff261d52-3435-4317-84b2-92e20420579e) | tata-usaha-klaster-1-promo |
 | 2026-12-16 | reels 15:00 (biasa VO) | Paket Dokumen Inti PJ PPI Puskesmas 2027 (0f416ef3-838b-4b82-b5c6-52ef76c8f5cc) | pj-ppi-puskesmas-promo |
+| 2026-12-18 | reels 15:00 (karakter VO) | PAKET DOKUMEN INTI KEPALA PUSKESMAS ILP 2026 (3e083695-07cc-4adc-9ab8-110570edbd4c) | kepala-puskesmas-ilp-promo |
