@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "REKAM MEDIS · CASEMIX · KOMITE MEDIK", "title": "RME masih banyak yang <b>telat dilengkapi DPJP?</b>", "sub": "Geser, ada kit yang bikin pemantauannya jauh lebih ringan."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Tidak tahu berapa persen RME yang lengkap tepat waktu", "DPJP baru diingatkan setelah klaim dikembalikan", "Selisih E-Klaim vs SATUSEHAT ketahuan belakangan"]},
+  "product": {"name": "Kit Kepatuhan RME Lengkap 1×24 Jam & Data Klaim Sesuai SATUSEHAT — RS 2027", "tagline": "Dari SK, SPO, sampai Excel yang menghitung kepatuhan tiap DPJP"},
+  "isi": {"title": "Isi kit-nya", "items": ["3 SK & pedoman implementasi", "15 SPO & 14 formulir siap edit", "3 Excel otomatis: kepatuhan RME per DPJP, matriks resource SATUSEHAT, rekonsiliasi E-Klaim", "Instrumen audit 24 butir + contoh laporan terisi", "5 bonus: kartu saku DPJP, bank 20 pertanyaan surveior, dll."]},
+  "cta": {"title": "Siapkan pemantauannya sebelum tahun baru", "price": "199.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
