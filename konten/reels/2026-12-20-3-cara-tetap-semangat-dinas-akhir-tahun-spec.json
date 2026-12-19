@@ -1,0 +1,28 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "bangsal_rs", "char": "perawat_pria", "mood": "sad", "papers": false,
+   "kicker": "DINAS AKHIR TAHUN", "title": "Orang lain libur, <b>kamu tetap dinas?</b>",
+   "vo": "Orang lain liburan akhir tahun, kamu tetap dinas di ruangan?"},
+  {"type": "compare", "bg": "nurse_station", "char": "perawat_pria",
+   "bad": "Dinas dijalani sambil terus menghitung yang terlewat.", "good": "Momen keluarga dijadwalkan sebelum atau sesudah dinas.",
+   "bad_label": "✕ Bikin capek hati", "good_label": "✓ Lebih lega",
+   "vo": "Pertama, jangan sibuk menghitung yang terlewat. Jadwalkan momen keluarga sebelum atau sesudah dinas, atau video call saat istirahat."},
+  {"type": "point", "bg": "bangsal_rs", "char": "perawat", "num": "02",
+   "title": "Bikin momen kecil bareng tim",
+   "text": "Makan bareng saat istirahat, saling ucapkan selamat, foto bersama.",
+   "vo": "Kedua, bikin momen kecil bareng tim. Makan bareng, saling ucapkan selamat. Rekan dinas juga keluarga."},
+  {"type": "point", "bg": "nurse_station", "char": "perawat_pria", "num": "03",
+   "title": "Jaga tenagamu sendiri",
+   "text": "Tidur cukup setelah dinas, cukup minum, pulang tepat waktu.",
+   "vo": "Ketiga, jaga tenagamu sendiri. Tidur cukup, cukup minum, dan pulang tepat waktu."},
+  {"type": "dialog", "bg": "bangsal_rs",
+   "left": {"char": "pasien", "mood": "happy"}, "right": {"char": "perawat_pria", "mood": "happy"},
+   "lines": [{"who": "left", "text": "Makasih ya, Mas, sudah jaga di hari libur."},
+             {"who": "right", "text": "Sama-sama, Pak. Cepat pulih ya."}],
+   "vo": "Ingat, ada pasien yang merasa aman karena kamu tetap di sini."},
+  {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "perawat_pria", "kepala_ruangan"],
+   "title": "Simpan buat teman yang dinas akhir tahun", "sub": "Tips nakes naik kelas tiap hari",
+   "vo": "Simpan dan kirim ke teman yang dinas akhir tahun, lalu follow naik kelas id."}
+ ]
+}

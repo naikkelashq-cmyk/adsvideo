@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-merujuk-pasien",
+ "cover": {
+  "kicker": "Puskesmas & Klinik",
+  "title": "3 Kesalahan Saat <span class='acc'>Merujuk Pasien</span> ke RS",
+  "sub": "Pasien sudah berangkat, tapi di RS tujuan malah tertahan. Sering awalnya dari sini.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Surat rujukan diisi seadanya",
+   "bad": "Cuma diagnosis singkat, tanpa ringkasan kondisi dan tindakan yang sudah diberikan.",
+   "good": "Tulis keluhan, tanda vital terakhir, tindakan & obat yang sudah diberi, plus alasan rujuk."
+  },
+  {
+   "title": "Pasien berangkat tanpa kabar",
+   "bad": "Pasien langsung dikirim, ternyata di RS tujuan tempat atau dokternya tidak siap.",
+   "good": "Hubungi RS tujuan dulu sesuai alur rujukan setempat, catat nama petugas yang menerima."
+  },
+  {
+   "title": "Keluarga tidak diberi penjelasan",
+   "bad": "Keluarga bingung kenapa dirujuk dan dokumen apa yang harus dibawa.",
+   "good": "Jelaskan alasan rujukan, lalu cek bersama: identitas, kartu jaminan, hasil pemeriksaan."
+  }
+ ],
+ "close": {
+  "title": "Kendala rujukan apa yang paling sering kamu temui <span class='acc'>di faskesmu?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan di puskesmas dan klinik."
+ },
+ "bad_label": "⚠ Yang sering terjadi",
+ "good_label": "✓ Lebih lancar"
+}
