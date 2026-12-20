@@ -1,0 +1,92 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "rekam_medis",
+   "char": "dokter",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "KOMITE MUTU RS",
+   "title": "Bukti PMKP baru <b>disusun menjelang survei?</b>",
+   "vo": "Komite mutu, bukti PMKP-mu baru disusun menjelang survei?"
+  },
+  {
+   "type": "dialog",
+   "bg": "rs_luar",
+   "left": {
+    "char": "direktur_rs",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "dokter",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Catatan validasi data indikatornya mana, Dok?"
+    },
+    {
+     "who": "right",
+     "text": "Validasinya pernah, tapi nggak dicatat…"
+    }
+   ],
+   "vo": "Ditanya catatan validasi data indikator, jawabannya cuma: pernah dilakukan, tapi nggak dicatat."
+  },
+  {
+   "type": "checklist",
+   "bg": "rekam_medis",
+   "char": "dokter",
+   "title": "Yang sering tercecer",
+   "items": [
+    "Data indikator di banyak file",
+    "Catatan validasi data",
+    "PDSA ditulis ulang mendadak",
+    "FMEA tahunan tertunda"
+   ],
+   "vo": "Data indikator tersebar di banyak file. PDSA ditulis ulang mendadak. FMEA tahunan tertunda."
+  },
+  {
+   "type": "compare",
+   "bg": "nurse_station",
+   "char": "dokter",
+   "bad": "Bukti dikumpulkan semalam sebelum survei.",
+   "good": "Bukti lahir tiap bulan dari kegiatan mutu.",
+   "bad_label": "✕ Sebelum",
+   "good_label": "✓ Sesudah",
+   "vo": "Padahal bukti mutu seharusnya lahir tiap bulan, dari kegiatan yang benar-benar berjalan."
+  },
+  {
+   "type": "product",
+   "image": "/tmp/produk.webp",
+   "char": "dokter",
+   "badge": "PROMO",
+   "name": "Paket Bukti PMKP RS",
+   "price": "149.000",
+   "normal_price": "1.149.000",
+   "bullets": [
+    "Dashboard indikator",
+    "Tracker PDSA & FMEA",
+    "2 SK, 15 SPO, 12 form"
+   ],
+   "vo": "Paket Bukti PMKP Komite Mutu RS dua belas bulan. Isinya dashboard indikator dan validasi. Tracker PDSA dan FMEA. Dua SK, lima belas SPO, dua belas formulir. Cuma seratus empat puluh sembilan ribu."
+  },
+  {
+   "type": "cta",
+   "bg": "rs_luar",
+   "chars": [
+    "perawat",
+    "dokter",
+    "direktur_rs"
+   ],
+   "title": "Biar bukti mutu nggak dikejar deadline",
+   "sub": "Info & order lewat link di bio",
+   "pills": [
+    "Link di bio",
+    "Follow @naik_kelas_id"
+   ],
+   "vo": "Cek link di bio, dan follow untuk tips mutu rumah sakit tiap hari."
+  }
+ ]
+}
