@@ -17,3 +17,4 @@
 | 2026-12-18 | reels 15:00 (karakter VO) | PAKET DOKUMEN INTI KEPALA PUSKESMAS ILP 2026 (3e083695-07cc-4adc-9ab8-110570edbd4c) | kepala-puskesmas-ilp-promo |
 | 2026-12-19 | carousel 10:00 | Kit Kepatuhan SE 8399/2026: RME Lengkap 1×24 Jam & Data Klaim 100% Sesuai SATUSEHAT — RS 2027 (a1748f0e-d535-4cfa-a10c-abcfe8c91b0b) | kit-kepatuhan-rme-1x24-jam-promo |
 | 2026-12-21 | reels 15:00 (karakter VO) | PAKET BUKTI PMKP KOMITE MUTU RS 12 BULAN 2027 (b519bcae-4b2d-43b9-b449-7d5312a343b6) | paket-bukti-pmkp-komite-mutu-promo |
+| 2026-12-22 | carousel 10:00 | Paket Dokumen Inti Unit Hemodialisis 2026 (270b85c6-41ec-4222-ab85-b696fa100f50) | unit-hemodialisis-promo |

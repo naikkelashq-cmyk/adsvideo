@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA UNIT HD · PERAWAT HD", "title": "Dokumen unit HD <b>siap diperiksa</b> minggu ini?", "sub": "Geser, ada paket yang merapikan semuanya dalam satu map."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Hasil uji air & catatan reuse dialiser tercecer", "Rasio perawat per shift dihitung manual", "SPO lama, belum format RS yang seragam"]},
+  "product": {"name": "Paket Dokumen Inti Unit Hemodialisis 2026", "tagline": "Dari SK & pedoman sampai Excel yang menghitung sendiri"},
+  "isi": {"title": "Isi paketnya", "items": ["33 SPO format RS + 11 formulir", "6 instrumen supervisi", "SK kebijakan, struktur unit & pedoman pelayanan", "Panduan mutu air & reuse dialiser", "4 Excel otomatis: adekuasi, uji air, rasio perawat, serologi & reuse"]},
+  "cta": {"title": "Rapikan dokumen HD sebelum awal tahun", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
