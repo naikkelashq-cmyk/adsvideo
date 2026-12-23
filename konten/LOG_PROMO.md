@@ -19,3 +19,4 @@
 | 2026-12-21 | reels 15:00 (karakter VO) | PAKET BUKTI PMKP KOMITE MUTU RS 12 BULAN 2027 (b519bcae-4b2d-43b9-b449-7d5312a343b6) | paket-bukti-pmkp-komite-mutu-promo |
 | 2026-12-22 | carousel 10:00 | Paket Dokumen Inti Unit Hemodialisis 2026 (270b85c6-41ec-4222-ab85-b696fa100f50) | unit-hemodialisis-promo |
 | 2026-12-23 | reels 15:00 (biasa VO) | Kit PPRA & Penatagunaan Antimikroba RS 2027 — Bukti PROGNAS 6 & 6.1 (bc20327a-369b-4fed-9c8d-eafcbef696c4) | kit-ppra-antimikroba-promo |
+| 2026-12-24 | carousel 10:00 | Kit Profil & Laporan Tahunan Puskesmas 2026 (0f4a8702-3d59-4678-86ad-6c77fdc8a5f7) | kit-profil-laporan-tahunan-puskesmas-promo |

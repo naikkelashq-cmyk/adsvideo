@@ -1,0 +1,81 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "bangsal_rs",
+   "char": "petugas_ppi",
+   "mood": "sad",
+   "papers": false,
+   "kicker": "IPCN · PERAWAT · BIDAN",
+   "title": "APD sudah dipakai benar, <b>tapi cara lepasnya?</b>",
+   "vo": "APD sudah kamu pakai dengan benar. Tapi cara melepasnya, sudah aman belum?"
+  },
+  {
+   "type": "dialog",
+   "bg": "nurse_station",
+   "left": {
+    "char": "petugas_ppi",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "perawat",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Tadi maskernya ditarik dari depan, ya?"
+    },
+    {
+     "who": "right",
+     "text": "Iya, biar cepat selesai."
+    }
+   ],
+   "vo": "Saat buru-buru, tangan gampang menyentuh bagian yang kotor. Ini tiga kesalahan yang sering terjadi."
+  },
+  {
+   "type": "point",
+   "bg": "bangsal_rs",
+   "char": "perawat_pria",
+   "num": "01",
+   "title": "Ikuti urutan lepas APD",
+   "text": "Bagian paling kotor dilepas lebih dulu, sesuai SPO RS.",
+   "vo": "Pertama, jangan asal lepas. Ikuti urutan sesuai SPO rumah sakit, bagian paling kotor dilepas lebih dulu."
+  },
+  {
+   "type": "compare",
+   "bg": "nurse_station",
+   "char": "perawat",
+   "bad_label": "✕ Kebiasaan",
+   "good_label": "✓ Lebih aman",
+   "bad": "Masker dan gaun ditarik dari bagian depan",
+   "good": "Lepas lewat tali belakang, sisi kotor digulung ke dalam",
+   "vo": "Kedua, jangan pegang bagian depan masker atau gaun. Lepas lewat tali belakang, lalu gulung sisi kotornya ke dalam."
+  },
+  {
+   "type": "checklist",
+   "bg": "bangsal_rs",
+   "title": "Sesudah lepas APD",
+   "items": [
+    "Buang ke tempat sampah infeksius",
+    "Bersihkan tangan",
+    "Baru pegang ponsel & catatan"
+   ],
+   "vo": "Ketiga, jangan langsung pegang ponsel. Buang APD ke tempat sampah infeksius, lalu bersihkan tanganmu.",
+   "char": "petugas_ppi"
+  },
+  {
+   "type": "cta",
+   "bg": "rs_luar",
+   "chars": [
+    "perawat",
+    "petugas_ppi",
+    "kepala_ruangan"
+   ],
+   "title": "Simpan buat pengingat sebelum lepas APD",
+   "sub": "Tips nakes tiap hari",
+   "vo": "Simpan konten ini buat pengingat timmu, dan follow untuk tips nakes tiap hari."
+  }
+ ]
+}
