@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-menjelaskan-kondisi-pasien-ke-keluarga",
+ "cover": {
+  "kicker": "Komunikasi Nakes",
+  "title": "3 Kesalahan Saat <span class='acc'>Menjelaskan Kondisi Pasien</span> ke Keluarga",
+  "sub": "Sudah dijelaskan panjang, tapi keluarga tetap bingung dan bertanya ulang. Sering awalnya dari sini.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Penuh istilah medis",
+   "bad": "Keluarga mengangguk, padahal tidak paham. Lalu bertanya hal yang sama ke petugas lain.",
+   "good": "Pakai bahasa sehari-hari, lalu minta keluarga mengulang dengan kata-kata mereka sendiri."
+  },
+  {
+   "title": "Dijelaskan di lorong ramai",
+   "bad": "Bicara sambil jalan, di depan pasien lain, ke siapa saja yang kebetulan ada.",
+   "good": "Cari tempat tenang dan pastikan yang diajak bicara keluarga penanggung jawab pasien."
+  },
+  {
+   "title": "Memberi janji yang belum pasti",
+   "bad": "“Tenang, besok pasti sudah boleh pulang.” Begitu meleset, kepercayaan langsung turun.",
+   "good": "Sampaikan yang sudah pasti, yang masih ditunggu, dan kapan DPJP memberi kabar berikutnya."
+  }
+ ],
+ "close": {
+  "title": "Pertanyaan keluarga apa yang paling sering bikin kamu <span class='acc'>bingung menjawab?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan satu ruangan."
+ },
+ "bad_label": "✕ Bikin bingung",
+ "good_label": "✓ Lebih jelas"
+}

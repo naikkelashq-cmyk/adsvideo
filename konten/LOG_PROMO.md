@@ -20,3 +20,4 @@
 | 2026-12-22 | carousel 10:00 | Paket Dokumen Inti Unit Hemodialisis 2026 (270b85c6-41ec-4222-ab85-b696fa100f50) | unit-hemodialisis-promo |
 | 2026-12-23 | reels 15:00 (biasa VO) | Kit PPRA & Penatagunaan Antimikroba RS 2027 — Bukti PROGNAS 6 & 6.1 (bc20327a-369b-4fed-9c8d-eafcbef696c4) | kit-ppra-antimikroba-promo |
 | 2026-12-24 | carousel 10:00 | Kit Profil & Laporan Tahunan Puskesmas 2026 (0f4a8702-3d59-4678-86ad-6c77fdc8a5f7) | kit-profil-laporan-tahunan-puskesmas-promo |
+| 2026-12-25 | reels 15:00 (karakter VO) | Kit Kerja Bulanan Penanggung Jawab Klaster ILP Puskesmas 2027 (073fd7e8-90df-48f8-a671-bbce57efd21d) | kit-kerja-bulanan-pj-klaster-ilp-promo |

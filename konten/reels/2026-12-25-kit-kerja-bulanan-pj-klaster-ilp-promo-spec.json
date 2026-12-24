@@ -1,0 +1,30 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "puskesmas_luar", "char": "bidan", "mood": "sad", "papers": true,
+   "kicker": "PJ KLASTER ILP PUSKESMAS",
+   "title": "Awal bulan, <b>ditagih laporan klaster lagi?</b>",
+   "vo": "Penanggung jawab klaster, awal bulan sudah ditagih laporan lagi?"},
+  {"type": "checklist", "bg": "rekam_medis", "char": "bidan", "title": "Yang dikejar tiap bulan",
+   "items": ["Rekap indikator klaster", "PWS per desa", "Tindak lanjut hasil rapat", "Catatan supervisi"],
+   "vo": "Rekap indikator, PWS per desa, tindak lanjut rapat, sampai catatan supervisi. Semuanya dikejar tiap bulan."},
+  {"type": "dialog", "bg": "rekam_medis",
+   "left": {"char": "kapus", "mood": "happy"}, "right": {"char": "bidan", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Rekap klaster bulan ini sudah masuk?"},
+             {"who": "right", "text": "Belum, Bu. Datanya masih tercecer."}],
+   "vo": "Kepala puskesmas sudah tanya, tapi datanya masih tercecer di banyak file."},
+  {"type": "compare", "bg": "puskesmas_luar", "char": "bidan",
+   "bad_label": "✕ Sebelum", "good_label": "✓ Sesudah",
+   "bad": "Format laporan dibuat ulang tiap bulan",
+   "good": "Tinggal isi template yang sama tiap bulan",
+   "vo": "Daripada bikin format baru tiap bulan, lebih tenang pakai satu kit kerja yang tinggal diisi."},
+  {"type": "product", "image": "/tmp/produk.webp", "char": "bidan", "badge": "PROMO",
+   "name": "Kit Kerja Bulanan PJ Klaster ILP 2027", "price": "149.000", "normal_price": "1.699.000",
+   "bullets": ["Excel rekap 4 klaster", "PWS per desa & tracker RTL", "20 SOP & 18 formulir"],
+   "vo": "Kit Kerja Bulanan Penanggung Jawab Klaster ILP. Ada Excel rekap empat klaster, PWS per desa, tracker RTL, dua puluh SOP, delapan belas formulir, dan contoh laporan bulanan terisi. Cuma seratus empat puluh sembilan ribu."},
+  {"type": "cta", "bg": "puskesmas_luar", "chars": ["bidan", "kapus", "perawat"],
+   "title": "Laporan klaster beres lebih tenang", "sub": "Info & order lewat link di bio",
+   "pills": ["Link di bio", "Follow @naik_kelas_id"],
+   "vo": "Cek link di bio sekarang, dan follow untuk tips kerja puskesmas tiap hari."}
+ ]
+}
