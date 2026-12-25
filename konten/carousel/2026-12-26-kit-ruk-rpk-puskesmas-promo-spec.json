@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA PUSKESMAS · PJ KLASTER", "title": "RUK masih <b>disalin dari tahun lalu?</b>", "sub": "Geser, ada kit yang bikin RUK 2028 & RPK 2027 berangkat dari data."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Data indikator tersebar di tiap PJ, angkanya tidak cocok", "Rapat prioritas jadi debat panjang tanpa dasar skor", "DPA turun, RPK harus cepat jadi tapi pagu dihitung manual"]},
+  "product": {"name": "Kit RUK 2028 & RPK 2027 Puskesmas per Klaster", "tagline": "Dari analisis situasi, skor USG, sampai monitoring realisasi"},
+  "isi": {"title": "Isi kit-nya", "items": ["4 Excel otomatis: analisis situasi & USG, RUK 2028, RPK 2027 cek pagu, monitoring", "3 SK, pedoman perencanaan & 5 panduan", "18 SOP & 12 formulir siap edit", "Instrumen telaah + contoh ringkasan RUK & laporan monitoring", "Bonus: poster A3 siklus & skor USG, bank 50 tanya-jawab, paparan lokakarya"]},
+  "cta": {"title": "Siapkan perencanaan sebelum lokakarya Januari", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
