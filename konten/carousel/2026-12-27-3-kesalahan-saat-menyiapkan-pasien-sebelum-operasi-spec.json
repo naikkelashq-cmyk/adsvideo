@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-menyiapkan-pasien-sebelum-operasi",
+ "cover": {
+  "kicker": "Keperawatan Perioperatif",
+  "title": "3 Kesalahan Saat <span class='acc'>Menyiapkan Pasien</span> Sebelum Operasi",
+  "sub": "Jadwal sudah siap, tapi pasien tertahan di pintu kamar operasi. Sering awalnya dari ruangan.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Puasa cuma disampaikan sekali",
+   "bad": "“Nanti puasa ya, Pak.” Pagi harinya pasien sudah minum teh karena tidak paham jamnya.",
+   "good": "Sebut jam mulai puasa sesuai instruksi dokter, tulis, lalu tanyakan ulang di pagi hari."
+  },
+  {
+   "title": "Kelengkapan dianggap urusan OK",
+   "bad": "Persetujuan tindakan belum ditandatangani, penandaan lokasi belum ada, baru ketahuan di OK.",
+   "good": "Sebelum diantar, cek gelang identitas, persetujuan tindakan & penandaan lokasi operasi."
+  },
+  {
+   "title": "Barang pribadi masih terpakai",
+   "bad": "Perhiasan, gigi palsu, atau cat kuku baru diminta dilepas saat pasien sudah di depan OK.",
+   "good": "Lepas sejak di ruangan, serahkan ke keluarga dengan catatan, sesuai SPO RS."
+  }
+ ],
+ "close": {
+  "title": "Hal apa yang paling sering <span class='acc'>terlewat</span> saat persiapan operasi di ruanganmu?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan satu ruangan."
+ },
+ "bad_label": "⚠ Bikin tertunda",
+ "good_label": "✓ Siap diantar"
+}

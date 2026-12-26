@@ -1,0 +1,83 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "mood": "sad",
+   "papers": false,
+   "kicker": "APOTEKER & TTK",
+   "title": "Obat <b>kedaluwarsa</b> masih nyelip di rak?",
+   "vo": "Obat kedaluwarsa masih nyelip di rak, padahal hampir diserahkan ke pasien?"
+  },
+  {
+   "type": "compare",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "bad": "Stok baru ditaruh di depan, stok lama terdorong ke belakang.",
+   "good": "Yang kedaluwarsa duluan, keluar duluan.",
+   "bad_label": "✕ Kebiasaan lama",
+   "good_label": "✓ Lebih aman",
+   "vo": "Biasanya karena stok baru ditaruh di depan, stok lama terdorong ke belakang dan terlupa."
+  },
+  {
+   "type": "point",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "num": "01",
+   "title": "Atur rak: terdekat di depan",
+   "text": "Obat dengan tanggal kedaluwarsa terdekat taruh paling depan, stok baru di belakang.",
+   "vo": "Pertama, atur rak. Obat yang tanggal kedaluwarsanya paling dekat taruh di depan, stok baru di belakang."
+  },
+  {
+   "type": "point",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "num": "02",
+   "title": "Beri tanda warna",
+   "text": "Tempel stiker warna pada obat yang mendekati tanggal kedaluwarsa, cek tiap bulan.",
+   "vo": "Kedua, tempel stiker warna di obat yang mendekati tanggal kedaluwarsa, dan cek ulang tiap bulan."
+  },
+  {
+   "type": "point",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "num": "03",
+   "title": "Cek lagi saat menyerahkan",
+   "text": "Lihat tanggal di kemasan sebelum obat sampai ke tangan pasien.",
+   "vo": "Ketiga, biasakan lihat tanggal di kemasan sekali lagi sebelum obat sampai ke tangan pasien."
+  },
+  {
+   "type": "doc",
+   "bg": "farmasi",
+   "char": "apoteker",
+   "doc_title": "RAK OBAT · CEK BULANAN",
+   "rows": [
+    "Terdekat di depan",
+    "Stiker terpasang",
+    "Dicek ulang"
+   ],
+   "stamp": "AMAN ✓",
+   "good": true,
+   "caption": "Kedaluwarsa dipisah, ikuti SPO RS.",
+   "vo": "Obat yang sudah kedaluwarsa langsung dipisahkan dan ditangani sesuai SPO di tempatmu."
+  },
+  {
+   "type": "cta",
+   "bg": "rs_luar",
+   "chars": [
+    "perawat",
+    "apoteker",
+    "dokter_wanita"
+   ],
+   "title": "Simpan buat cek rak obat di unitmu",
+   "sub": "Tips kerja nakes tiap hari",
+   "pills": [
+    "Simpan",
+    "Follow @naik_kelas_id"
+   ],
+   "vo": "Simpan konten ini, dan follow untuk tips kerja nakes tiap hari."
+  }
+ ]
+}
