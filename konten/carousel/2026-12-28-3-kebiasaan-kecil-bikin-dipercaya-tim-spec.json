@@ -1,0 +1,32 @@
+{
+ "slug": "3-kebiasaan-kecil-bikin-dipercaya-tim",
+ "cover": {
+  "kicker": "Karier & Kerja Tim",
+  "title": "3 Kebiasaan Kecil yang Bikin Kamu <span class='acc'>Dipercaya Tim</span>",
+  "sub": "Kepercayaan rekan kerja jarang datang dari hal besar. Biasanya dari hal kecil yang konsisten.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Janji kecil ditepati",
+   "bad": "“Nanti saya cek, ya.” Lalu lupa, dan rekan harus menagih sampai dua kali.",
+   "good": "Sebut kapan kamu cek, lalu kabari hasilnya walau belum selesai."
+  },
+  {
+   "title": "Kesalahan diakui duluan",
+   "bad": "Salah catat ketahuan rekan, lalu buru-buru mencari alasan.",
+   "good": "Sampaikan sendiri lebih dulu: apa yang terjadi dan apa yang sudah diperbaiki."
+  },
+  {
+   "title": "Bantu tanpa harus diminta",
+   "bad": "Rekan kewalahan, kamu diam karena “itu bukan pasien saya.”",
+   "good": "Tawarkan satu bantuan yang jelas: “Aku bantu ukur tanda vital bed 3, ya?”"
+  }
+ ],
+ "close": {
+  "title": "Kebiasaan kecil apa yang bikin kamu <span class='acc'>percaya</span> sama rekan kerja?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim di unitmu."
+ },
+ "bad_label": "✕ Bikin ragu",
+ "good_label": "✓ Bikin dipercaya"
+}

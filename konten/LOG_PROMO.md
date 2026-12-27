@@ -22,3 +22,4 @@
 | 2026-12-24 | carousel 10:00 | Kit Profil & Laporan Tahunan Puskesmas 2026 (0f4a8702-3d59-4678-86ad-6c77fdc8a5f7) | kit-profil-laporan-tahunan-puskesmas-promo |
 | 2026-12-25 | reels 15:00 (karakter VO) | Kit Kerja Bulanan Penanggung Jawab Klaster ILP Puskesmas 2027 (073fd7e8-90df-48f8-a671-bbce57efd21d) | kit-kerja-bulanan-pj-klaster-ilp-promo |
 | 2026-12-26 | carousel 10:00 | Kit RUK 2028 & RPK 2027 Puskesmas per Klaster (829b0739-29bf-42a6-809a-65f053a424be) | kit-ruk-rpk-puskesmas-promo |
+| 2026-12-28 | reels 15:00 (karakter VO) | Paket SOP Klaster 4 Penanggulangan Penyakit Menular ILP Puskesmas 2026 (950c81b2-b7fe-45ce-a2f1-e92ed1c0a518) | paket-sop-klaster-4-p2pm-promo |

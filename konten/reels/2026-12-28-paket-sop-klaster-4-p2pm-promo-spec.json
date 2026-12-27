@@ -1,0 +1,30 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "puskesmas_luar", "char": "perawat_pria", "mood": "sad", "papers": true,
+   "kicker": "PJ KLASTER 4 PUSKESMAS",
+   "title": "SOP surveilans <b>masih versi lama?</b>",
+   "vo": "Pegang klaster empat di puskesmas? Coba cek, SOP surveilansmu masih versi lama?"},
+  {"type": "dialog", "bg": "puskesmas_luar",
+   "left": {"char": "kapus", "mood": "happy"}, "right": {"char": "perawat_pria", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Sinyal SKDR minggu ini sudah diverifikasi?"},
+             {"who": "right", "text": "Sudah dicek, Bu. Tapi buktinya belum ada."}],
+   "vo": "Sinyal SKDR sudah dicek, tapi buktinya tidak ada. Ditanya kepala puskesmas, jadi bingung sendiri."},
+  {"type": "checklist", "bg": "rekam_medis", "char": "perawat_pria", "title": "Yang sering tercecer",
+   "items": ["Bukti verifikasi sinyal SKDR", "Line list & kurva epidemik", "Pelacakan pasien TBC mangkir", "Kaskade HIV & triple eliminasi"],
+   "vo": "Line list dugaan KLB, pelacakan pasien TBC yang mangkir, sampai kaskade HIV. Datanya tersebar di banyak buku."},
+  {"type": "compare", "bg": "rekam_medis", "char": "perawat_pria",
+   "bad_label": "✕ Sekarang", "good_label": "✓ Dengan paket",
+   "bad": "SOP disalin dari puskesmas lain, rekap dihitung manual",
+   "good": "60 SOP format puskesmas + 6 Excel yang menghitung otomatis",
+   "vo": "Daripada menyalin SOP puskesmas lain dan merekap manual, pakai satu paket yang sudah rapi."},
+  {"type": "product", "image": "/tmp/produk.webp", "char": "perawat_pria", "badge": "PROMO",
+   "name": "Paket SOP Klaster 4 ILP Puskesmas 2026", "price": "149.000", "normal_price": "1.699.000",
+   "bullets": ["60 SOP + 4 SK + 14 formulir", "6 Excel otomatis (SKDR, TBC)", "Bonus poster respons KLB"],
+   "vo": "Paket SOP Klaster Empat Penanggulangan Penyakit Menular. Isinya enam puluh SOP, empat SK, empat belas formulir, dan enam Excel otomatis. Cuma seratus empat puluh sembilan ribu."},
+  {"type": "cta", "bg": "puskesmas_luar", "chars": ["perawat_pria", "kapus", "bidan"],
+   "title": "Klaster 4 rapi, bukti siap ditunjukkan", "sub": "Info & order lewat link di bio",
+   "pills": ["Link di bio", "Follow @naik_kelas_id"],
+   "vo": "Cek link di bio sekarang, dan follow untuk tips kerja puskesmas tiap hari."}
+ ]
+}
