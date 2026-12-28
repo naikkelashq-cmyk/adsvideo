@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KOMITE MUTU · TIM AKREDITASI RS", "title": "SPO sudah lengkap, surveior tetap tanya <b>“buktinya mana?”</b>", "sub": "Geser, ada paket yang menyiapkan regulasi sekaligus contoh buktinya."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Bukti pelaksanaan baru dikumpulkan menjelang survei", "Pokja bingung bentuk laporan, notulen & audit yang dicari", "Kesiapan 16 bab dipantau manual, tidak tahu mana yang belum"]},
+  "product": {"name": "Paket Dokumen Inti Akreditasi Rumah Sakit Edisi 2027", "tagline": "Regulasi 16 bab + contoh bukti terisi, Word, Excel & PowerPoint"},
+  "isi": {"title": "Isi paketnya", "items": ["299 dokumen 16 bab: 62 SK, 33 pedoman & panduan, 17 program kerja, 142 SPO, 45 formulir", "48 contoh bukti terisi + format kosongnya", "16 rencana kerja pokja 2027 per bulan", "6 alat Excel: penilaian mandiri 806 EP, rencana survei, pemantau bukti", "17 PPT sosialisasi untuk staf"]},
+  "cta": {"title": "Siapkan buktinya dari awal 2027", "price": "149.000", "normal_price": "1.699.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
