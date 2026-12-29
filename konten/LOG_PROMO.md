@@ -24,3 +24,4 @@
 | 2026-12-26 | carousel 10:00 | Kit RUK 2028 & RPK 2027 Puskesmas per Klaster (829b0739-29bf-42a6-809a-65f053a424be) | kit-ruk-rpk-puskesmas-promo |
 | 2026-12-28 | reels 15:00 (karakter VO) | Paket SOP Klaster 4 Penanggulangan Penyakit Menular ILP Puskesmas 2026 (950c81b2-b7fe-45ce-a2f1-e92ed1c0a518) | paket-sop-klaster-4-p2pm-promo |
 | 2026-12-29 | carousel 10:00 | Paket Dokumen Inti Akreditasi Rumah Sakit Edisi 2027 (818a3fa4-d6cb-4c2f-a2f6-08f7e2771bc2) | paket-dokumen-inti-akreditasi-rs-edisi-2027-promo |
+| 2026-12-30 | reels 15:00 (biasa VO) | Paket Dokumen Inti Akreditasi Puskesmas Bab I–V 2027 (fceac3b4-324f-4e39-846a-36317ff5a348) | akreditasi-puskesmas-bab-1-5-promo |

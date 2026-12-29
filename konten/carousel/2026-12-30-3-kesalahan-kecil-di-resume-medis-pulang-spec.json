@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-kecil-di-resume-medis-pulang",
+ "cover": {
+  "kicker": "Rekam Medis & Casemix",
+  "title": "3 Kesalahan Kecil di <span class='acc'>Resume Medis Pulang</span>",
+  "sub": "Kelihatannya sepele, tapi bikin berkas bolak-balik antara ruangan, DPJP, dan unit rekam medis.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Diagnosis serba singkatan",
+   "bad": "Ditulis “DM, HT, CKD” tanpa keterangan, petugas koding harus menebak maksudnya.",
+   "good": "Tulis diagnosis utama & penyerta dengan jelas. Singkatan hanya yang ada di daftar RS."
+  },
+  {
+   "title": "Tindakan tidak masuk resume",
+   "bad": "Tindakan di ruangan tidak ditulis karena “sudah ada di catatan lain.”",
+   "good": "Sebelum pasien pulang, cocokkan resume dengan catatan tindakan & hasil penunjang."
+  },
+  {
+   "title": "Verifikasi DPJP ditunda",
+   "bad": "Resume sudah diisi, tapi menunggu dicek DPJP sampai berkas menumpuk berhari-hari.",
+   "good": "Sepakati satu jam rutin cek resume bersama DPJP tiap hari, jangan tunggu akhir bulan."
+  }
+ ],
+ "close": {
+  "title": "Kesalahan mana yang paling sering bikin <span class='acc'>berkas balik</span> di RS-mu?",
+  "sub": "Tulis di komentar. Simpan & bagikan ke tim rekam medis dan ruangan."
+ },
+ "bad_label": "✕ Bikin bolak-balik",
+ "good_label": "✓ Lebih rapi"
+}
