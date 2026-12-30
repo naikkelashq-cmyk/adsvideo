@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.webp",
+  "hook": {"kicker": "KEPALA INSTALASI FARMASI RS", "title": "Harga beli obat sudah dibandingkan dengan <b>nilai klaimnya?</b>", "sub": "Geser, ada paket yang merapikan kerja farmasi setahun penuh."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Nilai obat dicari satu per satu tiap ada klaim", "Status Fornas tersebar di catatan tiap apoteker", "Bukti PKPO baru dicari menjelang survei"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Instalasi Farmasi RS 2027", "tagline": "192 file Word & Excel siap edit untuk kerja farmasi 12 bulan"},
+  "isi": {"title": "Isi paketnya", "items": ["Excel pemetaan nilai klaim obat JKN, selisih muncul otomatis", "Excel pembanding formularium RS dengan Fornas", "60 SPO lengkap bagan alir + 32 formulir kerja", "12 contoh laporan bulanan terisi", "Peta bukti & penilaian mandiri 53 elemen PKPO"]},
+  "cta": {"title": "Rapikan kerja farmasi dari awal 2027", "price": "149.000", "normal_price": "1.499.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}

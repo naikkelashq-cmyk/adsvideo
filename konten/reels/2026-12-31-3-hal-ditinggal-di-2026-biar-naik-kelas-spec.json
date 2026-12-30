@@ -1,0 +1,91 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "nurse_station",
+   "char": "kepala_ruangan",
+   "mood": "sad",
+   "papers": true,
+   "kicker": "MALAM TAHUN BARU",
+   "title": "Mau naik kelas di 2027? <b>Tinggalkan 3 hal ini</b>",
+   "vo": "Mau naik kelas tahun depan? Tinggalkan tiga hal ini malam ini juga."
+  },
+  {
+   "type": "dialog",
+   "bg": "bangsal_rs",
+   "left": {
+    "char": "kepala_ruangan",
+    "mood": "happy"
+   },
+   "right": {
+    "char": "perawat",
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "left",
+     "text": "Mau jadi penanggung jawab kegiatan bulan depan?"
+    },
+    {
+     "who": "right",
+     "text": "Nanti aja, Kak. Belum siap…"
+    }
+   ],
+   "vo": "Ditawari jadi penanggung jawab kegiatan, jawabnya nanti aja, belum siap."
+  },
+  {
+   "type": "compare",
+   "bg": "nurse_station",
+   "char": "perawat",
+   "bad": "Nunggu merasa siap dulu, baru mau maju.",
+   "good": "Ambil satu kesempatan kecil: jadi PJ kegiatan atau presentasi singkat.",
+   "bad_label": "✕ Tinggalkan",
+   "good_label": "✓ Ganti dengan",
+   "vo": "Pertama, berhenti menunggu siap. Ambil satu kesempatan kecil dulu."
+  },
+  {
+   "type": "point",
+   "bg": "nurse_station",
+   "char": "perawat_pria",
+   "num": "02",
+   "title": "Simpan bukti kerjamu",
+   "text": "Sertifikat, kegiatan, dan kontribusi dikumpulkan tiap bulan di satu folder.",
+   "vo": "Kedua, jangan biarkan kerjamu tidak tercatat. Simpan sertifikat dan bukti kegiatan tiap bulan di satu folder."
+  },
+  {
+   "type": "compare",
+   "bg": "bangsal_rs",
+   "char": "bidan",
+   "bad": "Jalan sendiri, bingung harus belajar apa.",
+   "good": "Cari satu mentor atau teman bertumbuh, ngobrol rutin tiap bulan.",
+   "bad_label": "✕ Tinggalkan",
+   "good_label": "✓ Ganti dengan",
+   "vo": "Ketiga, berhenti jalan sendirian. Cari satu mentor, lalu ngobrol rutin tiap bulan."
+  },
+  {
+   "type": "checklist",
+   "bg": "nurse_station",
+   "char": "kepala_ruangan",
+   "title": "Mulai minggu pertama 2027",
+   "items": [
+    "Pilih 1 kesempatan kecil",
+    "Siapkan folder bukti kerja",
+    "Tentukan 1 mentor"
+   ],
+   "vo": "Mulai minggu pertama. Satu kesempatan, satu folder, satu mentor."
+  },
+  {
+   "type": "cta",
+   "bg": "rs_luar",
+   "chars": [
+    "perawat",
+    "kepala_ruangan",
+    "bidan"
+   ],
+   "title": "Simpan buat resolusi kerjamu",
+   "sub": "Bagikan ke rekan satu tim",
+   "vo": "Simpan video ini, dan follow Naik Kelas untuk tips nakes tiap hari."
+  }
+ ]
+}
