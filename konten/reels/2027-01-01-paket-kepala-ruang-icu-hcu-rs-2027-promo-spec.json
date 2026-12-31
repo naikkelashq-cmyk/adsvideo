@@ -1,0 +1,30 @@
+{
+ "brand": "nkhq",
+ "scenes": [
+  {"type": "hook", "bg": "bangsal_rs", "char": "perawat", "mood": "sad", "papers": true,
+   "kicker": "KEPALA RUANG ICU & HCU",
+   "title": "Akhir bulan, <b>hitung ulang BOR lagi?</b>",
+   "vo": "Kepala ruang ICU, akhir bulan sibuk menghitung ulang BOR dan lama rawat lagi?"},
+  {"type": "checklist", "bg": "nurse_station", "char": "perawat", "title": "Yang bikin akhir bulan berat",
+   "items": ["BOR & lama rawat dihitung ulang", "Audit bundle tak jadi grafik", "Data pelatihan perawat tercecer", "Laporan dibuat dari nol"],
+   "vo": "Audit bundle sudah dikerjakan, tapi tidak pernah jadi grafik. Data pelatihan perawat juga tersebar di banyak map."},
+  {"type": "dialog", "bg": "bangsal_rs",
+   "left": {"char": "dokter", "mood": "happy"}, "right": {"char": "perawat", "mood": "sad"},
+   "lines": [{"who": "left", "text": "Tren audit bundle bulan ini gimana?"},
+             {"who": "right", "text": "Datanya ada, Dok. Grafiknya belum sempat."}],
+   "vo": "Begitu ditanya trennya, datanya ada, tapi grafiknya belum sempat dibuat."},
+  {"type": "compare", "bg": "nurse_station", "char": "perawat",
+   "bad_label": "✕ Sekarang", "good_label": "✓ Dengan paket",
+   "bad": "Rekap manual, diulang setiap akhir bulan",
+   "good": "Satu register Excel, indikator terhitung otomatis",
+   "vo": "Bayangkan satu register pasien, lalu BOR dan indikator lain terhitung otomatis."},
+  {"type": "product", "image": "/tmp/produk.webp", "char": "perawat", "badge": "PROMO",
+   "name": "Paket Inti Kepala Ruang ICU & HCU", "price": "149.000", "normal_price": "1.499.000",
+   "bullets": ["39 SPO + 25 formulir", "6 Excel otomatis + grafik", "Contoh laporan terisi"],
+   "vo": "Pakai Paket Dokumen Inti Kepala Ruang ICU dan HCU. Ada tiga puluh sembilan SPO, dua puluh lima formulir, enam Excel otomatis, plus contoh laporan terisi. Cuma seratus empat puluh sembilan ribu."},
+  {"type": "cta", "bg": "rs_luar", "chars": ["perawat", "kepala_ruangan", "dokter"],
+   "title": "Laporan ICU rapi, data siap ditunjukkan", "sub": "Info & order lewat link di bio",
+   "pills": ["Link di bio", "Follow @naik_kelas_id"],
+   "vo": "Cek link di bio sekarang, dan follow untuk tips kerja rumah sakit tiap hari."}
+ ]
+}

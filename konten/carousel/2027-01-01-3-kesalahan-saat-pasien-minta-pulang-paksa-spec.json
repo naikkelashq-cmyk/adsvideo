@@ -1,0 +1,32 @@
+{
+ "slug": "3-kesalahan-saat-pasien-minta-pulang-paksa",
+ "cover": {
+  "kicker": "Etika & Hukum Pelayanan",
+  "title": "3 Kesalahan Saat Pasien <span class='acc'>Minta Pulang Paksa</span>",
+  "sub": "Pulang atas permintaan sendiri itu hak pasien. Yang sering bermasalah justru cara kita menanganinya.",
+  "teaser": true
+ },
+ "items": [
+  {
+   "title": "Langsung beri formulir",
+   "bad": "Keluarga minta pulang, petugas langsung memberi formulir tanpa menanyakan alasannya.",
+   "good": "Tanyakan dulu alasannya: biaya, urusan keluarga, atau takut? Bisa jadi ada jalan keluarnya."
+  },
+  {
+   "title": "Risiko dijelaskan sekilas",
+   "bad": "Risiko pulang lebih awal hanya disebut sekilas oleh petugas yang kebetulan jaga.",
+   "good": "Libatkan DPJP menjelaskan risikonya dengan bahasa sederhana, lalu catat sesuai SPO RS."
+  },
+  {
+   "title": "Pulang tanpa bekal",
+   "bad": "Setelah tanda tangan, pasien pulang begitu saja tanpa edukasi dan rencana kontrol.",
+   "good": "Tetap beri edukasi tanda bahaya, obat yang diresepkan, dan saran kontrol ke faskes terdekat."
+  }
+ ],
+ "close": {
+  "title": "Alasan apa yang paling sering kamu temui saat pasien <span class='acc'>minta pulang?</span>",
+  "sub": "Tulis di komentar. Simpan & bagikan ke rekan satu ruanganmu."
+ },
+ "bad_label": "✕ Bikin runyam",
+ "good_label": "✓ Lebih aman"
+}
