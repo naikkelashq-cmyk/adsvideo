@@ -27,3 +27,4 @@
 | 2026-12-30 | reels 15:00 (biasa VO) | Paket Dokumen Inti Akreditasi Puskesmas Bab I–V 2027 (fceac3b4-324f-4e39-846a-36317ff5a348) | akreditasi-puskesmas-bab-1-5-promo |
 | 2026-12-31 | carousel 10:00 | Paket Dokumen Inti Kepala Instalasi Farmasi RS 2027 (e524a3f5-1fb8-43f0-92c1-8d4a9ead6fe5) | paket-dokumen-inti-kepala-instalasi-farmasi-rs-2027-promo |
 | 2027-01-01 | reels 15:00 (karakter VO) | Paket Dokumen Inti Kepala Ruang ICU & HCU Rumah Sakit 2027 (347af95e-843b-4496-aa18-28688716bf95) | paket-kepala-ruang-icu-hcu-rs-2027-promo |
+| 2027-01-02 | carousel 10:00 | Paket Dokumen Inti Kepala Instalasi Laboratorium Rumah Sakit 2027 (feca57e0-f2ed-4432-88d1-bf2b648cfc72) | paket-kepala-instalasi-laboratorium-rs-2027-promo |

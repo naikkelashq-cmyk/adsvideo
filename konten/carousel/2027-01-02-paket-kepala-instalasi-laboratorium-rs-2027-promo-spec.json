@@ -1,0 +1,9 @@
+{
+  "brand": "nkhq",
+  "image": "/tmp/produk.jpg",
+  "hook": {"kicker": "KEPALA INSTALASI LABORATORIUM RS", "title": "Hasil lab selesai, tapi <b>jejak datanya bolong?</b>", "sub": "Geser, ada yang bisa bikin kerja lab lebih rapi."},
+  "pain": {"title": "Yang sering bikin pusing", "items": ["Kontrol mutu diulang tanpa catatan penyebab", "Nilai kritis ditelepon, jam & penerimanya tak tertulis", "Reagen kedaluwarsa baru ketahuan saat mau dipakai"]},
+  "product": {"name": "Paket Dokumen Inti Kepala Instalasi Laboratorium RS 2027", "tagline": "132 file Word & Excel siap edit"},
+  "isi": {"title": "Isi paketnya", "items": ["55 SPO, 18 formulir, 3 SK & 2 pedoman", "Excel Levey-Jennings + aturan Westgard", "Excel nilai kritis hitung waktu lapor", "Stok reagen FEFO, alat, kalibrasi & PME", "Contoh laporan bulanan terisi"]},
+  "cta": {"title": "Rapikan mutu lab mulai bulan ini", "price": "149.000", "normal_price": "1.499.000", "button": "Order sekarang", "note": "Link order ada di bio"}
+}
